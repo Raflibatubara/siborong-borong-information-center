@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ilustrasi Rumah Makan Batak">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#451a03"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <radialGradient id="lampGlow1" cx="50%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tableTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Interior Wooden Wall -->
+  <rect width="800" height="450" fill="url(#wall)"/>
+
+  <!-- Highland Window View -->
+  <g>
+    <rect x="255" y="62" width="290" height="175" rx="12" fill="url(#sky)" stroke="#291203" stroke-width="10"/>
+    <path d="M260 198 Q330 140 410 175 T540 165 L540 232 L260 232 Z" fill="#15803d"/>
+    <path d="M260 212 Q350 172 440 198 T540 192 L540 232 L260 232 Z" fill="#166534"/>
+    <line x1="400" y1="62" x2="400" y2="237" stroke="#291203" stroke-width="6"/>
+  </g>
+
+  <!-- Traditional Gorga Accent Strip -->
+  <rect x="0" y="252" width="800" height="22" fill="#1c1917"/>
+  <g fill="#dc2626">
+    <polygon points="20,274 45,252 70,274"/>
+    <polygon points="90,274 115,252 140,274"/>
+    <polygon points="160,274 185,252 210,274"/>
+    <polygon points="590,274 615,252 640,274"/>
+    <polygon points="660,274 685,252 710,274"/>
+    <polygon points="730,274 755,252 780,274"/>
+  </g>
+  <g fill="#fafaf9">
+    <circle cx="80" cy="263" r="4"/>
+    <circle cx="150" cy="263" r="4"/>
+    <circle cx="650" cy="263" r="4"/>
+    <circle cx="720" cy="263" r="4"/>
+  </g>
+
+  <!-- Hanging Warm Pendant Lamps -->
+  <rect width="800" height="450" fill="url(#lampGlow1)"/>
+  <g>
+    <line x1="160" y1="0" x2="160" y2="78" stroke="#1c1917" stroke-width="4"/>
+    <path d="M122 108 Q160 66 198 108 Z" fill="#d97706" stroke="#78350f" stroke-width="3"/>
+    <circle cx="160" cy="112" r="10" fill="#fef08a"/>
+
+    <line x1="640" y1="0" x2="640" y2="78" stroke="#1c1917" stroke-width="4"/>
+    <path d="M602 108 Q640 66 678 108 Z" fill="#d97706" stroke="#78350f" stroke-width="3"/>
+    <circle cx="640" cy="112" r="10" fill="#fef08a"/>
+  </g>
+
+  <!-- Wooden Dining Table -->
+  <polygon points="40,450 135,288 665,288 760,450" fill="url(#tableTop)" stroke="#291203" stroke-width="4"/>
+
+  <!-- Dining Spread on Table -->
+  <!-- Main Dish Plate (Spiced Fish) -->
+  <g>
+    <ellipse cx="400" cy="362" rx="108" ry="48" fill="#fafaf9" stroke="#d6d3d1" stroke-width="3"/>
+    <ellipse cx="400" cy="362" rx="88" ry="36" fill="#d97706"/>
+    <path d="M335 362 Q385 332 455 358 Q400 392 335 362 Z" fill="#facc15" stroke="#854d0e" stroke-width="2"/>
+    <circle cx="360" cy="356" r="3" fill="#1c1917"/>
+    <path d="M375 372 Q410 365 442 374" fill="none" stroke="#16a34a" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Rice Plate Left -->
+  <g>
+    <ellipse cx="222" cy="385" rx="64" ry="30" fill="#fafaf9" stroke="#d6d3d1" stroke-width="2.5"/>
+    <ellipse cx="222" cy="382" rx="44" ry="20" fill="#f5f5f4"/>
+    <ellipse cx="222" cy="378" rx="34" ry="14" fill="#ffffff"/>
+  </g>
+
+  <!-- Side Dish / Sambal Bowl Right -->
+  <g>
+    <ellipse cx="578" cy="380" rx="52" ry="24" fill="#fafaf9" stroke="#d6d3d1" stroke-width="2.5"/>
+    <ellipse cx="578" cy="379" rx="38" ry="16" fill="#dc2626"/>
+    <circle cx="570" cy="378" r="4" fill="#16a34a"/>
+    <circle cx="586" cy="381" r="3.5" fill="#16a34a"/>
+  </g>
+
+  <!-- Warm Tea Glass -->
+  <g>
+    <rect x="520" y="294" width="34" height="44" rx="6" fill="#fef3c7" fill-opacity="0.45" stroke="#fafaf9" stroke-width="2"/>
+    <rect x="523" y="308" width="28" height="27" rx="4" fill="#b45309" fill-opacity="0.8"/>
+  </g>
+</svg>

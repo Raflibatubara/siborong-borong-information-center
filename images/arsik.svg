@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ilustrasi Arsik Ikan Mas Khas Batak">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b2314"/>
+      <stop offset="100%" stop-color="#5c3820"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plateRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#e7e5e4"/>
+    </linearGradient>
+    <radialGradient id="sauce" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="65%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </radialGradient>
+    <linearGradient id="fishBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="45%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1c0d04" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g opacity="0.16" stroke="#1f1108" stroke-width="2">
+    <path d="M0 75 Q240 65 800 82"/>
+    <path d="M0 155 Q360 170 800 148"/>
+    <path d="M0 295 Q400 282 800 304"/>
+    <path d="M0 385 Q280 398 800 378"/>
+  </g>
+  <rect width="800" height="450" fill="url(#glow)"/>
+
+  <!-- Banana leaf accent -->
+  <ellipse cx="400" cy="240" rx="260" ry="150" fill="#15803d" opacity="0.28" transform="rotate(-6 400 240)"/>
+
+  <!-- Ceramic Plate -->
+  <g filter="url(#shadow)">
+    <ellipse cx="400" cy="232" rx="235" ry="152" fill="url(#plateRim)"/>
+    <ellipse cx="400" cy="230" rx="205" ry="128" fill="#fafaf9" stroke="#d6d3d1" stroke-width="2"/>
+  </g>
+
+  <!-- Turmeric & Andaliman Sauce Pool -->
+  <ellipse cx="400" cy="232" rx="185" ry="110" fill="url(#sauce)"/>
+  <ellipse cx="370" cy="205" rx="95" ry="42" fill="#fde68a" opacity="0.22"/>
+
+  <!-- Lemongrass stalks -->
+  <g transform="rotate(-14 390 265)">
+    <rect x="255" y="268" width="150" height="10" rx="5" fill="#d9f99d"/>
+    <rect x="255" y="268" width="38" height="10" rx="5" fill="#ecfccb"/>
+    <rect x="275" y="282" width="140" height="9" rx="4.5" fill="#bef264"/>
+  </g>
+
+  <!-- Carp Fish (Ikan Mas) -->
+  <g transform="translate(0,-6)">
+    <!-- Tail fin -->
+    <path d="M518 228 L578 182 Q565 230 578 278 Z" fill="#ca8a04" stroke="#92400e" stroke-width="2"/>
+    <!-- Dorsal fin -->
+    <path d="M325 182 Q395 142 465 178 Z" fill="#ca8a04" stroke="#92400e" stroke-width="2"/>
+    <!-- Ventral fin -->
+    <path d="M360 278 Q390 308 425 280 Z" fill="#ca8a04" stroke="#92400e" stroke-width="2"/>
+    <!-- Body -->
+    <path d="M235 232 Q310 158 430 182 Q495 196 528 228 Q495 266 430 278 Q310 298 235 232 Z" fill="url(#fishBody)" stroke="#854d0e" stroke-width="2.5"/>
+    <!-- Belly highlight -->
+    <path d="M275 244 Q360 278 465 256" fill="none" stroke="#fef08a" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+    <!-- Gill & eye -->
+    <path d="M300 198 Q316 232 298 265" fill="none" stroke="#854d0e" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="272" cy="222" r="7" fill="#fef9c3" stroke="#713f12" stroke-width="2"/>
+    <circle cx="271" cy="222" r="3.5" fill="#1c1917"/>
+    <!-- Scale arcs -->
+    <g fill="none" stroke="#a16207" stroke-width="1.8" opacity="0.55">
+      <path d="M335 205 Q348 222 335 238"/>
+      <path d="M362 200 Q375 222 362 246"/>
+      <path d="M390 198 Q403 222 390 250"/>
+      <path d="M418 202 Q430 224 418 248"/>
+      <path d="M446 208 Q456 226 446 244"/>
+    </g>
+  </g>
+
+  <!-- Kecombrang (Torch Ginger) & Batak Chives -->
+  <g>
+    <ellipse cx="355" cy="186" rx="18" ry="8" fill="#fb7185" transform="rotate(-25 355 186)"/>
+    <ellipse cx="372" cy="182" rx="16" ry="7" fill="#f43f5e" transform="rotate(15 372 182)"/>
+    <ellipse cx="448" cy="264" rx="16" ry="7" fill="#fb7185" transform="rotate(20 448 264)"/>
+
+    <!-- Green chives / bawang batak -->
+    <path d="M290 266 Q335 250 385 262" fill="none" stroke="#16a34a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M308 276 Q352 262 395 272" fill="none" stroke="#22c55e" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M410 185 Q450 172 486 190" fill="none" stroke="#16a34a" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Red chilies -->
+    <path d="M312 192 Q330 184 342 196" fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+    <path d="M460 245 Q478 238 492 248" fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Andaliman berries -->
+    <g fill="#365314">
+      <circle cx="348" cy="224" r="3.2"/>
+      <circle cx="356" cy="229" r="3"/>
+      <circle cx="408" cy="236" r="3.2"/>
+      <circle cx="416" cy="231" r="2.8"/>
+      <circle cx="322" cy="252" r="3"/>
+      <circle cx="468" cy="212" r="3"/>
+    </g>
+  </g>
+</svg>
