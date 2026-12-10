@@ -1,0 +1,102 @@
+[
+  {
+    "id": "wisata",
+    "name": "Wisata",
+    "icon": "🏞",
+    "colorFrom": "#1f7a5a",
+    "colorTo": "#2b7bb9",
+    "description": "Panorama dataran tinggi, ruang terbuka, dan situs sejarah lokal.",
+    "showInNav": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "kuliner",
+    "name": "Kuliner",
+    "icon": "🍲",
+    "colorFrom": "#b5651d",
+    "colorTo": "#e0a040",
+    "description": "Hidangan khas Batak dan rumah makan lokal di sekitar Siborong-borong.",
+    "showInNav": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "penginapan",
+    "name": "Penginapan",
+    "icon": "🏨",
+    "colorFrom": "#2b7bb9",
+    "colorTo": "#5aa0d0",
+    "description": "Hotel dan homestay di wilayah kecamatan dan sekitar Bandara Silangit.",
+    "showInNav": true,
+    "sortOrder": 3
+  },
+  {
+    "id": "transportasi",
+    "name": "Transportasi",
+    "icon": "🚌",
+    "colorFrom": "#4a6572",
+    "colorTo": "#7a99a8",
+    "description": "Akses transportasi udara Bandara Silangit dan jalur darat lintas Sumatera.",
+    "showInNav": true,
+    "sortOrder": 4
+  },
+  {
+    "id": "pendidikan",
+    "name": "Pendidikan",
+    "icon": "🎓",
+    "colorFrom": "#6a4fb0",
+    "colorTo": "#9a84d6",
+    "description": "Informasi satuan pendidikan dasar dan menengah.",
+    "showInNav": true,
+    "sortOrder": 5
+  },
+  {
+    "id": "kesehatan",
+    "name": "Kesehatan",
+    "icon": "🏥",
+    "colorFrom": "#c0392b",
+    "colorTo": "#e57368",
+    "description": "Fasilitas kesehatan masyarakat dan apotek setempat.",
+    "showInNav": true,
+    "sortOrder": 6
+  },
+  {
+    "id": "layanan",
+    "name": "Pemerintahan & Layanan",
+    "icon": "🏛",
+    "colorFrom": "#37474f",
+    "colorTo": "#78909c",
+    "description": "Layanan administrasi pemerintahan kecamatan dan layanan darurat.",
+    "showInNav": false,
+    "sortOrder": 7
+  },
+  {
+    "id": "umkm",
+    "name": "UMKM",
+    "icon": "🛍",
+    "colorFrom": "#2e8b57",
+    "colorTo": "#7bc99a",
+    "description": "Pasar tradisional, hasil bumi, dan kerajinan lokal.",
+    "showInNav": true,
+    "sortOrder": 8
+  },
+  {
+    "id": "budaya",
+    "name": "Budaya",
+    "icon": "🎶",
+    "colorFrom": "#8e3b46",
+    "colorTo": "#c46a74",
+    "description": "Warisan budaya, seni tari, tenun ulos, dan sistem kekerabatan Batak.",
+    "showInNav": true,
+    "sortOrder": 9
+  },
+  {
+    "id": "berita",
+    "name": "Berita & Event",
+    "icon": "📰",
+    "colorFrom": "#1f6f8b",
+    "colorTo": "#4fa3c0",
+    "description": "Agenda budaya, kegiatan warga, dan informasi acara lokal.",
+    "showInNav": true,
+    "sortOrder": 10
+  }
+]

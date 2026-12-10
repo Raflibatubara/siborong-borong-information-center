@@ -1,0 +1,63 @@
+{
+  "region": {
+    "name": "Siborong-borong",
+    "level": "Kecamatan",
+    "regency": "Kabupaten Tapanuli Utara",
+    "province": "Sumatera Utara",
+    "country": "Indonesia"
+  },
+  "title": "Tentang Siborong-borong",
+  "overview": "Siborong-borong adalah sebuah kecamatan di Kabupaten Tapanuli Utara, Provinsi Sumatera Utara. Wilayahnya dikenal sebagai dataran tinggi di jalur lintas antar kota dan dekat Bandara Sisingamangaraja XII (Silangit).",
+  "facts": [
+    {
+      "id": "sejarah",
+      "label": "Sejarah",
+      "value": "Informasi belum tersedia",
+      "status": "needs_verification"
+    },
+    {
+      "id": "letak-geografis",
+      "label": "Letak geografis",
+      "value": "Tapanuli Utara, Sumatera Utara (koordinat resmi: belum diverifikasi)",
+      "status": "needs_verification"
+    },
+    {
+      "id": "kondisi-wilayah",
+      "label": "Kondisi wilayah",
+      "value": "Dataran tinggi; detail iklim dan ketinggian belum diverifikasi",
+      "status": "needs_verification"
+    },
+    {
+      "id": "desa-kelurahan",
+      "label": "Desa/kelurahan",
+      "value": "Informasi belum tersedia",
+      "status": "needs_verification"
+    },
+    {
+      "id": "demografi",
+      "label": "Demografi",
+      "value": "Informasi belum tersedia (rujuk BPS Tapanuli Utara)",
+      "status": "needs_verification"
+    },
+    {
+      "id": "potensi-daerah",
+      "label": "Potensi daerah",
+      "value": "Pertanian, perdagangan, dan akses transportasi udara (perlu data pendukung)",
+      "status": "needs_verification"
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/search?query=Siborong-borong"
+    },
+    {
+      "label": "Google Maps",
+      "url": "https://www.google.com/maps/search/Siborong-borong"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://id.wikipedia.org/wiki/Siborong-borong,_Tapanuli_Utara"
+    }
+  ]
+}
