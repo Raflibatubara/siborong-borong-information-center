@@ -222,9 +222,9 @@ window.SBB_DB = {
     },
     "images": [
       {
-        "url": "images/mi-gomak.svg",
-        "alt": "Ilustrasi Mi Gomak khas Batak",
-        "caption": "Mi Gomak dengan kuah rempah dan telur rebus",
+        "url": "images/mi-gomak.jpg",
+        "alt": "Mi Gomak khas Batak",
+        "caption": "Hidangan Mi Gomak khas Batak",
         "isPrimary": true
       }
     ],
