@@ -121,10 +121,18 @@ window.SBB_DB = {
       "facilities": "Belum tersedia",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/panorama-siborongborong.jpg",
+        "alt": "Panorama Kecamatan Siborong-borong, Tapanuli Utara",
+        "caption": "Lanskap dataran tinggi di Kecamatan Siborong-borong, Tapanuli Utara",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["wisata", "alam", "dataran tinggi"],
     "featured": true,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "w2",
@@ -144,10 +152,18 @@ window.SBB_DB = {
       "facilities": "Belum tersedia",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/taman-keluarga.jpg",
+        "alt": "Ilustrasi foto taman bermain keluarga",
+        "caption": "Contoh foto ruang bermain keluarga di ruang terbuka",
+        "credit": "Wikimedia Commons / Pak.syafda (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["wisata", "taman", "keluarga"],
     "featured": true,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "w3",
@@ -167,10 +183,18 @@ window.SBB_DB = {
       "facilities": "Belum tersedia",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/situs-sejarah.jpg",
+        "alt": "Tugu bersejarah Batak di Tapanuli Utara",
+        "caption": "Contoh foto situs tugu sejarah masyarakat Batak di Tapanuli Utara",
+        "credit": "Wikimedia Commons / Christian Advs Sltg (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["wisata", "sejarah"],
     "featured": true,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "k1",
@@ -192,15 +216,16 @@ window.SBB_DB = {
     },
     "images": [
       {
-        "url": "images/arsik.svg",
-        "alt": "Ilustrasi Arsik ikan mas khas Batak",
-        "caption": "Hidangan Arsik ikan mas berbumbu kuning dan andaliman",
+        "url": "images/arsik.jpg",
+        "alt": "Hidangan Arsik Ikan Mas khas Batak",
+        "caption": "Arsik ikan mas berbumbu kuning dan andaliman khas Batak",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "isPrimary": true
       }
     ],
     "tags": ["kuliner", "batak", "ikan mas", "andaliman"],
     "featured": true,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "k2",
@@ -225,12 +250,13 @@ window.SBB_DB = {
         "url": "images/mi-gomak.jpg",
         "alt": "Mi Gomak khas Batak",
         "caption": "Hidangan Mi Gomak khas Batak",
+        "credit": null,
         "isPrimary": true
       }
     ],
     "tags": ["kuliner", "batak", "mi lidi", "andaliman"],
     "featured": true,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "k3",
@@ -252,15 +278,16 @@ window.SBB_DB = {
     },
     "images": [
       {
-        "url": "images/rumah-makan-batak.svg",
-        "alt": "Ilustrasi Rumah Makan Batak",
-        "caption": "Suasana meja makan rumah makan khas Batak",
+        "url": "images/rumah-makan-batak.jpg",
+        "alt": "Sajian masakan khas Batak",
+        "caption": "Contoh sajian hidangan tradisional khas Batak",
+        "credit": "Wikimedia Commons (CC BY 2.0)",
         "isPrimary": true
       }
     ],
     "tags": ["kuliner", "rumah makan"],
     "featured": true,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "p1",
@@ -280,10 +307,18 @@ window.SBB_DB = {
       "facilities": "Belum tersedia",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/hotel-bandara.jpg",
+        "alt": "Contoh foto gedung hotel",
+        "caption": "Contoh foto penginapan hotel (ilustrasi)",
+        "credit": "Wikimedia Commons (CC BY 3.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["penginapan", "hotel", "silangit"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "p2",
@@ -303,10 +338,18 @@ window.SBB_DB = {
       "facilities": "Belum tersedia",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/homestay-batak.jpg",
+        "alt": "Rumah tradisional Batak Toba",
+        "caption": "Contoh penginapan bernuansa arsitektur tradisional Batak Toba",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["penginapan", "homestay"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "t1",
@@ -326,10 +369,25 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/bandara-silangit.jpg",
+        "alt": "Bandara Sisingamangaraja XII Silangit",
+        "caption": "Area Bandara Sisingamangaraja XII (Silangit), Siborong-borong",
+        "credit": "Wikimedia Commons / SunDawn (CC BY-SA 4.0)",
+        "isPrimary": true
+      },
+      {
+        "url": "images/bandara-silangit-apron.jpg",
+        "alt": "Pesawat di apron Bandara Silangit",
+        "caption": "Aktivitas penerbangan di apron Bandara Silangit",
+        "credit": "Wikimedia Commons / SunDawn (CC BY-SA 4.0)",
+        "isPrimary": false
+      }
+    ],
     "tags": ["transportasi", "bandara", "silangit", "penerbangan"],
     "featured": true,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "t2",
@@ -349,10 +407,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/jalur-lintas.jpg",
+        "alt": "Ilustrasi jalan lintas antar kota di Indonesia",
+        "caption": "Contoh kondisi jalan lintas penghubung antar wilayah",
+        "credit": "Wikimedia Commons / Taufik (CC0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["transportasi", "jalur lintas", "darat"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "e1",
@@ -372,10 +438,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/sd-negeri.png",
+        "alt": "Kegiatan belajar siswa Sekolah Dasar",
+        "caption": "Contoh dokumentasi kegiatan siswa Sekolah Dasar",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["pendidikan", "sd"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "e2",
@@ -395,10 +469,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/sma-smk.jpg",
+        "alt": "Contoh gedung sekolah menengah atas di Sumatera Utara",
+        "caption": "Contoh foto lingkungan sekolah menengah di Sumatera Utara",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["pendidikan", "sma", "smk"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "s1",
@@ -418,10 +500,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/puskesmas.jpg",
+        "alt": "Contoh gedung layanan Puskesmas",
+        "caption": "Contoh foto fasilitas layanan kesehatan tingkat pertama (Puskesmas)",
+        "credit": "Wikimedia Commons (CC BY 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["kesehatan", "puskesmas"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "s2",
@@ -441,10 +531,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/apotek.jpg",
+        "alt": "Contoh gerai apotek",
+        "caption": "Contoh foto layanan apotek",
+        "credit": "Wikimedia Commons / Kiaryabagusadiwardana (CC BY 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["kesehatan", "apotek"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "g1",
@@ -464,10 +562,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/kantor-camat.jpg",
+        "alt": "Ilustrasi gedung Kantor Camat",
+        "caption": "Ilustrasi gedung Kantor Camat (foto asli Siborong-borong belum tersedia)",
+        "credit": "Wikimedia Commons / Casiyem (CC BY 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["layanan", "pemerintahan", "kecamatan"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "g2",
@@ -487,10 +593,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": "110 / 112"
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/polsek.jpg",
+        "alt": "Contoh gedung Kantor Polisi Sektor",
+        "caption": "Contoh foto kantor pelayanan kepolisian tingkat sektor (Polsek)",
+        "credit": "Wikimedia Commons / Zhilal Darma (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["layanan", "keamanan", "darurat"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "u1",
@@ -510,10 +624,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/pasar-tradisional.jpg",
+        "alt": "Kawasan Kelurahan Pasar Siborong-borong, Tapanuli Utara",
+        "caption": "Suasana kawasan Kelurahan Pasar Siborong-borong, Tapanuli Utara",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["umkm", "pasar", "perdagangan"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "u2",
@@ -533,10 +655,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/kerajinan-ulos.jpg",
+        "alt": "Perajin menenun kain Ulos Batak",
+        "caption": "Proses menenun kain tradisional Ulos Batak",
+        "credit": "Wikimedia Commons / Pratechno (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["umkm", "ulos", "kerajinan"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "b1",
@@ -556,10 +686,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/tor-tor.jpg",
+        "alt": "Penampilan Tari Tor-tor Batak Toba",
+        "caption": "Tarian tradisional Tor-tor masyarakat Batak Toba",
+        "credit": "Wikimedia Commons / PL 05 SIGIT (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["budaya", "tari", "adat", "batak"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "b2",
@@ -579,10 +717,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/ulos.jpg",
+        "alt": "Koleksi kain tenun Ulos Batak",
+        "caption": "Kain tenun tradisional Ulos Batak",
+        "credit": "Wikimedia Commons / Ning Gusti (CC0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["budaya", "tenun", "ulos", "batak"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "b3",
@@ -602,10 +748,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/dalihan-na-tolu.jpg",
+        "alt": "Prosesi adat Mangulosi dalam budaya Batak",
+        "caption": "Tradisi adat Mangulosi sebagai wujud kekerabatan Dalihan Na Tolu",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["budaya", "adat", "kekerabatan", "batak"],
     "featured": false,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "n1",
@@ -625,10 +779,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/festival-budaya.jpg",
+        "alt": "Perayaan Festival Budaya Danau Toba",
+        "caption": "Contoh dokumentasi festival budaya masyarakat Batak",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["berita", "event", "festival"],
     "featured": true,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "n2",
@@ -648,10 +810,18 @@ window.SBB_DB = {
       "facilities": "-",
       "contact": null
     },
-    "images": [],
+    "images": [
+      {
+        "url": "images/gotong-royong.jpg",
+        "alt": "Kegiatan gotong royong warga",
+        "caption": "Contoh dokumentasi kegiatan gotong royong masyarakat",
+        "credit": "Wikimedia Commons / Andesta Saputra (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
     "tags": ["berita", "warga", "gotong royong"],
     "featured": true,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-22"
   }
 ],
   about: {
