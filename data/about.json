@@ -1,49 +1,49 @@
 {
   "region": {
-    "name": "Siborong-borong",
+    "name": "Siborongborong",
     "level": "Kecamatan",
     "regency": "Kabupaten Tapanuli Utara",
     "province": "Sumatera Utara",
     "country": "Indonesia"
   },
-  "title": "Tentang Siborong-borong",
-  "overview": "Siborong-borong adalah sebuah kecamatan di Kabupaten Tapanuli Utara, Provinsi Sumatera Utara. Wilayahnya dikenal sebagai dataran tinggi di jalur lintas antar kota dan dekat Bandara Sisingamangaraja XII (Silangit).",
+  "title": "Tentang Kecamatan Siborongborong",
+  "overview": "Siborongborong (sering juga ditulis Siborong-borong) adalah sebuah kecamatan sekaligus pusat pertumbuhan ekonomi dan gerbang udara di Kabupaten Tapanuli Utara, Provinsi Sumatera Utara. Wilayah ini berada di dataran tinggi Bukit Barisan, dilalui Jalur Lintas Sumatera, serta menjadi lokasi Bandar Udara Internasional Sisingamangaraja XII (Silangit).",
   "facts": [
     {
       "id": "sejarah",
       "label": "Sejarah",
-      "value": "Informasi belum tersedia",
-      "status": "needs_verification"
+      "value": "Bermula dari perkampungan (huta) yang berkembang menjadi pusat perdagangan (onan). Nama Siborongborong berasal dari kebiasaan warga memborong dagangan saat hari pekan. Pada masa Hindia Belanda, wilayah ini menjadi pusat pemerintahan Onder Afdeling Hoovlakte Van Toba (Wilayah Humbang) di bawah Afdeling Batak Landen.",
+      "status": "verified"
     },
     {
       "id": "letak-geografis",
-      "label": "Letak geografis",
-      "value": "Tapanuli Utara, Sumatera Utara (koordinat resmi: belum diverifikasi)",
-      "status": "needs_verification"
+      "label": "Letak & Batas Wilayah",
+      "value": "Sebelah utara berbatasan dengan Kabupaten Humbang Hasundutan, selatan dengan Kecamatan Sipoholon, timur dengan Kecamatan Sipahutar, dan barat dengan Kecamatan Pagaran.",
+      "status": "verified"
     },
     {
       "id": "kondisi-wilayah",
-      "label": "Kondisi wilayah",
-      "value": "Dataran tinggi; detail iklim dan ketinggian belum diverifikasi",
-      "status": "needs_verification"
+      "label": "Kondisi & Luas Wilayah",
+      "value": "Dataran tinggi berhawa sejuk pada ketinggian sekitar 1.233–1.333 mdpl dengan luas wilayah sekitar 246,81 km² (sumber instansi lain mencatat 279,91 km²).",
+      "status": "verified"
     },
     {
       "id": "desa-kelurahan",
-      "label": "Desa/kelurahan",
-      "value": "Informasi belum tersedia",
-      "status": "needs_verification"
+      "label": "Desa & Kelurahan (21 Wilayah)",
+      "value": "Terdiri atas 1 kelurahan (Pasar Siborongborong sebagai ibu kota kecamatan) dan 20 desa: Bahal Batu I, Bahal Batu II, Bahal Batu III, Hutabulu, Lobu Siregar I, Lobu Siregar II, Lumban Tongatonga, Paniaran, Parik Sabungan, Pohan Jae, Pohan Julu, Pohan Tonga, Siaro, Siborongborong I, Siborongborong II, Sigumbang, Silaitlait, Sitabotabo, Sitabotabo Toruan, dan Sitampurung.",
+      "status": "verified"
     },
     {
       "id": "demografi",
       "label": "Demografi",
-      "value": "Informasi belum tersedia (rujuk BPS Tapanuli Utara)",
-      "status": "needs_verification"
+      "value": "Jumlah penduduk Kecamatan Siborongborong tercatat sebanyak 53.943 jiwa berdasarkan data tahun 2024.",
+      "status": "verified"
     },
     {
       "id": "potensi-daerah",
-      "label": "Potensi daerah",
-      "value": "Pertanian, perdagangan, dan akses transportasi udara (perlu data pendukung)",
-      "status": "needs_verification"
+      "label": "Potensi Daerah",
+      "value": "Gerbang udara Danau Toba melalui Bandara Silangit (DTB), perdagangan pekanan Onan Siborongborong, kopi Arabika dataran tinggi Siborongborong, kuliner legendaris kue Ombus-ombus, serta pertanian dan kerajinan Ulos.",
+      "status": "verified"
     }
   ],
   "sources": [

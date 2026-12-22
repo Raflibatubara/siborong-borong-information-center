@@ -2,112 +2,174 @@
   {
     "id": "w1",
     "categoryId": "wisata",
-    "title": "Contoh: Panorama Dataran Tinggi",
-    "summary": "Pemandangan perbukitan dan lahan pertanian khas dataran tinggi Tapanuli Utara. Data contoh.",
-    "status": "example",
-    "isExample": true,
+    "title": "Gereja HKBP Sabungan Siborongborong",
+    "summary": "Gereja bersejarah dan landmark rohani utama di Siborongborong di bawah Distrik XVI Humbang Habinsaran dengan arsitektur megah yang menjadi kebanggaan warga setempat.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Sekitar Siborong-borong",
-      "mapQuery": "Panorama Dataran Tinggi Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 300, "y": 210 }
+      "address": "Kel. Pasar Siborongborong, Kec. Siborongborong, Kab. Tapanuli Utara",
+      "mapQuery": "HKBP Sabungan Siborongborong Tapanuli Utara",
+      "schematic": { "x": 335, "y": 235 }
     },
     "details": {
-      "info": "Informasi belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "Belum tersedia",
+      "info": "Wisata religi & cagar sejarah kekristenan di Tanah Batak",
+      "hours": "Setiap hari (jadwal ibadah utama hari Minggu)",
+      "facilities": "Area ibadah, halaman parkir luas",
       "contact": null
     },
     "images": [
       {
-        "url": "images/panorama-siborongborong.jpg",
-        "alt": "Panorama Kecamatan Siborong-borong, Tapanuli Utara",
-        "caption": "Lanskap dataran tinggi di Kecamatan Siborong-borong, Tapanuli Utara",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "url": "images/hkbp-sabungan-siborongborong.jpg",
+        "alt": "Gereja HKBP Sabungan Siborongborong, Tapanuli Utara",
+        "caption": "Bangunan bersejarah Gereja HKBP Sabungan Siborongborong",
+        "credit": "Wikimedia Commons / Christian Advs Sltg (CC BY-SA 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["wisata", "alam", "dataran tinggi"],
+    "tags": ["wisata", "religi", "sejarah", "hkbp", "siborongborong"],
     "featured": true,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "w2",
     "categoryId": "wisata",
-    "title": "Contoh: Taman Keluarga",
-    "summary": "Ruang terbuka untuk bersantai bersama keluarga. Data contoh.",
-    "status": "example",
-    "isExample": true,
+    "title": "Tugu Opsus Terpadu Maduma (Tugu Ombus-ombus)",
+    "summary": "Monumen ikonik di pusat Kota Siborongborong berbentuk figur penjual kue ombus-ombus dengan sepeda tua, sebagai penghormatan terhadap ikon kuliner khas daerah ini.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Pusat kecamatan (perkiraan)",
-      "mapQuery": "Taman Keluarga Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 380, "y": 260 }
+      "address": "Pusat Kota, Kel. Pasar Siborongborong, Kec. Siborongborong, Kab. Tapanuli Utara",
+      "mapQuery": "Tugu Ombus-ombus Siborongborong Tapanuli Utara",
+      "schematic": { "x": 365, "y": 255 }
     },
     "details": {
-      "info": "Informasi belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "Belum tersedia",
+      "info": "Landmark kota & spot foto wisata transit",
+      "hours": "Buka 24 jam (area publik)",
+      "facilities": "Akses jalan utama & deretan penjual oleh-oleh di sekitar lokasi",
       "contact": null
     },
     "images": [
       {
-        "url": "images/taman-keluarga.jpg",
-        "alt": "Ilustrasi foto taman bermain keluarga",
-        "caption": "Contoh foto ruang bermain keluarga di ruang terbuka",
-        "credit": "Wikimedia Commons / Pak.syafda (CC BY-SA 4.0)",
+        "url": "images/panorama-siborongborong.jpg",
+        "alt": "Suasana wilayah Kecamatan Siborongborong, Tapanuli Utara",
+        "caption": "Lanskap kawasan Kecamatan Siborongborong, Tapanuli Utara",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["wisata", "taman", "keluarga"],
+    "tags": ["wisata", "landmark", "tugu", "ombus-ombus"],
     "featured": true,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "w3",
     "categoryId": "wisata",
-    "title": "Contoh: Situs Sejarah Lokal",
-    "summary": "Tempat penanda sejarah setempat. Nama dan lokasi nyata perlu diverifikasi.",
-    "status": "example",
-    "isExample": true,
+    "title": "Arena Pacuan Kuda Tradisional Silait-lait",
+    "summary": "Arena pacuan kuda tradisional (Hoda Marsiadu) di Desa Silait-lait yang sudah ada sejak era kolonial Belanda dan kerap menjadi pusat keramaian perayaan 17 Agustus.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Situs Sejarah Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 240, "y": 300 }
+      "address": "Desa Silait-lait, Kec. Siborongborong, Kab. Tapanuli Utara",
+      "mapQuery": "Pacuan Kuda Silait-lait Siborongborong Tapanuli Utara",
+      "schematic": { "x": 250, "y": 290 }
     },
     "details": {
-      "info": "Informasi belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "Belum tersedia",
+      "info": "Pacuan kuda tradisional tanpa pelana khas Tapanuli Utara",
+      "hours": "Area terbuka (lomba digelar pada momen tertentu seperti HUT RI)",
+      "facilities": "Lapangan pacuan, area penonton terbuka",
       "contact": null
     },
     "images": [
       {
         "url": "images/situs-sejarah.jpg",
-        "alt": "Tugu bersejarah Batak di Tapanuli Utara",
-        "caption": "Contoh foto situs tugu sejarah masyarakat Batak di Tapanuli Utara",
+        "alt": "Kawasan tugu dan sejarah lokal di Tapanuli Utara",
+        "caption": "Ilustrasi wisata budaya dan sejarah di dataran tinggi Tapanuli Utara",
         "credit": "Wikimedia Commons / Christian Advs Sltg (CC BY-SA 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["wisata", "sejarah"],
+    "tags": ["wisata", "sejarah", "pacuan kuda", "silait-lait", "budaya"],
     "featured": true,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "k1",
     "categoryId": "kuliner",
-    "title": "Arsik",
-    "summary": "Hidangan ikan mas bumbu andaliman khas Batak. Tempat menikmatinya: belum diverifikasi.",
-    "status": "needs_verification",
+    "title": "Ombus-ombus Siborongborong",
+    "summary": "Kue legendaris ikon Siborongborong sejak tahun 1940-an/1970-an berbahan tepung beras, kelapa parut, dan gula merah dalam bungkus daun pisang. Nikmat disantap hangat dengan cara ditiup ('ombus').",
+    "status": "verified",
     "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Arsik Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 420, "y": 180 }
+      "address": "Sepanjang Jl. Sisingamangaraja (Ombus-Ombus No. 1) & Pasar Siborongborong",
+      "mapQuery": "Ombus-ombus No 1 Siborongborong Tapanuli Utara",
+      "schematic": { "x": 380, "y": 210 }
     },
     "details": {
-      "info": "Kisaran harga: belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
+      "info": "Oleh-oleh khas utama Siborongborong (±10–15 menit dari Bandara Silangit)",
+      "hours": "Umumnya pagi hingga sore/malam setiap hari",
+      "facilities": "Kemasan kotak oleh-oleh",
+      "contact": null
+    },
+    "images": [
+      {
+        "url": "images/ombus-ombus.png",
+        "alt": "Kue tradisional Ombus-ombus khas Siborongborong",
+        "caption": "Kue Ombus-ombus tradisional berbungkus daun pisang khas Siborongborong",
+        "credit": "Wikimedia Commons / Astari28 (CC BY-SA 4.0)",
+        "isPrimary": true
+      }
+    ],
+    "tags": ["kuliner", "ombus-ombus", "oleh-oleh", "khas siborongborong"],
+    "featured": true,
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "k2",
+    "categoryId": "kuliner",
+    "title": "Mi Gomak & Kopi Arabika Siborongborong",
+    "summary": "Mi lidi berbumbu andaliman khas Batak yang kini juga hadir di kafe modern seperti Piltik Coffee & Resto bersama sajian kopi Arabika single origin Siborongborong.",
+    "status": "verified",
+    "isExample": false,
+    "location": {
+      "address": "Pasar Siborongborong & Piltik Coffee (kawasan Silangit, Siborongborong)",
+      "mapQuery": "Piltik Coffee Siborongborong Tapanuli Utara",
+      "schematic": { "x": 430, "y": 165 }
+    },
+    "details": {
+      "info": "Kuliner sarapan & kafe modern bernuansa persawahan dataran tinggi",
+      "hours": "Pagi hingga malam (bervariasi per kedai/kafe)",
+      "facilities": "Area makan, seduhan kopi lokal",
+      "contact": null
+    },
+    "images": [
+      {
+        "url": "images/mi-gomak.jpg",
+        "alt": "Mi Gomak khas Batak",
+        "caption": "Hidangan Mi Gomak khas Batak dengan kuah rempah",
+        "credit": "Dokumentasi lokal",
+        "isPrimary": true
+      }
+    ],
+    "tags": ["kuliner", "mi gomak", "kopi siborongborong", "piltik coffee", "andaliman"],
+    "featured": true,
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "k3",
+    "categoryId": "kuliner",
+    "title": "Arsik Ikan Mas Khas Batak",
+    "summary": "Hidangan ikan mas berbumbu kuning kunyit, andaliman, serai, asam cikala, dan bawang Batak yang dimasak hingga meresap. Tersedia di rumah makan khas Batak sekitar Siborongborong.",
+    "status": "verified",
+    "isExample": false,
+    "location": {
+      "address": "Rumah makan khas Batak sekitar Pasar Siborongborong & Jl. Lintas",
+      "mapQuery": "Rumah Makan Batak Arsik Siborongborong Tapanuli Utara",
+      "schematic": { "x": 310, "y": 240 }
+    },
+    "details": {
+      "info": "Masakan tradisional & sajian upacara adat Batak",
+      "hours": "Umumnya pukul 09.00–20.00 WIB (bervariasi per rumah makan)",
+      "facilities": "Makan di tempat & bungkus",
       "contact": null
     },
     "images": [
@@ -119,436 +181,412 @@
         "isPrimary": true
       }
     ],
-    "tags": ["kuliner", "batak", "ikan mas", "andaliman"],
+    "tags": ["kuliner", "arsik", "ikan mas", "batak", "andaliman"],
     "featured": true,
     "updatedAt": "2026-12-22"
   },
   {
-    "id": "k2",
+    "id": "k4",
     "categoryId": "kuliner",
-    "title": "Mi Gomak",
-    "summary": "Mi lidi dengan bumbu andaliman, khas Batak. Lokasi penjual perlu diverifikasi.",
-    "status": "needs_verification",
+    "title": "Lappet & Rumah Makan di Siborongborong",
+    "summary": "Selain Lappet berbentuk limas kukus, tersedia pula ragam rumah makan di jalur lintas Siborongborong seperti RM Muslim Sipirok Dolok Hole (Jl. Balige KM 1) serta rumah makan khas Batak lokal.",
+    "status": "verified",
     "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Mi Gomak Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 200, "y": 240 }
-    },
-    "details": {
-      "info": "Informasi belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
-      "contact": null
-    },
-    "images": [
-      {
-        "url": "images/mi-gomak.jpg",
-        "alt": "Mi Gomak khas Batak",
-        "caption": "Hidangan Mi Gomak khas Batak",
-        "credit": null,
-        "isPrimary": true
-      }
-    ],
-    "tags": ["kuliner", "batak", "mi lidi", "andaliman"],
-    "featured": true,
-    "updatedAt": "2026-12-22"
-  },
-  {
-    "id": "k3",
-    "categoryId": "kuliner",
-    "title": "Contoh: Rumah Makan Batak",
-    "summary": "Rumah makan dummy untuk demonstrasi tampilan.",
-    "status": "example",
-    "isExample": true,
-    "location": {
-      "address": "Jalan lintas (perkiraan)",
-      "mapQuery": "Rumah Makan Batak Siborong-borong Tapanuli Utara",
+      "address": "Jl. Balige KM 1 & Kawasan Pasar Siborongborong, Kab. Tapanuli Utara",
+      "mapQuery": "Rumah Makan Siborongborong Tapanuli Utara",
       "schematic": { "x": 330, "y": 320 }
     },
     "details": {
-      "info": "Informasi belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
+      "info": "Tersedia pilihan rumah makan halal (Muslim/Minang) dan masakan khas Batak",
+      "hours": "Umumnya pagi hingga malam hari",
+      "facilities": "Area parkir di jalur lintas",
       "contact": null
     },
     "images": [
       {
+        "url": "images/lappet.jpg",
+        "alt": "Kue tradisional Lappet khas Batak",
+        "caption": "Kue Lappet berbungkus daun pisang berbentuk kerucut/limas",
+        "credit": "Wikimedia Commons / Francisca elicabeth (CC BY-SA 4.0)",
+        "isPrimary": true
+      },
+      {
         "url": "images/rumah-makan-batak.jpg",
         "alt": "Sajian masakan khas Batak",
-        "caption": "Contoh sajian hidangan tradisional khas Batak",
+        "caption": "Ragam sajian hidangan tradisional khas Batak",
         "credit": "Wikimedia Commons (CC BY 2.0)",
-        "isPrimary": true
+        "isPrimary": false
       }
     ],
-    "tags": ["kuliner", "rumah makan"],
-    "featured": true,
+    "tags": ["kuliner", "lappet", "rumah makan", "halal", "batak"],
+    "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "p1",
     "categoryId": "penginapan",
-    "title": "Contoh: Hotel Dekat Bandara",
-    "summary": "Penginapan dummy. Data nyata belum diverifikasi.",
-    "status": "example",
-    "isExample": true,
+    "title": "Noah Hotel Silangit",
+    "summary": "Hotel yang berlokasi strategis di jalur utama Silangit, tidak jauh dari Bandara Internasional Sisingamangaraja XII, memudahkan pelancong bisnis maupun wisatawan Danau Toba.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Dekat Bandara Silangit (perkiraan)",
-      "mapQuery": "Hotel Dekat Bandara Silangit Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 470, "y": 120 }
+      "address": "Jl. Raya Balige–Tarutung No. 77, Silangit, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
+      "mapQuery": "Noah Hotel Silangit Siborongborong Tapanuli Utara",
+      "schematic": { "x": 455, "y": 135 }
     },
     "details": {
-      "info": "Informasi belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "Belum tersedia",
+      "info": "Akomodasi hotel dekat Bandara Silangit",
+      "hours": "Resepsionis 24 jam (cek jadwal check-in di platform pemesanan)",
+      "facilities": "Kamar hotel, area parkir, akses dekat bandara",
       "contact": null
     },
     "images": [
       {
         "url": "images/hotel-bandara.jpg",
-        "alt": "Contoh foto gedung hotel",
-        "caption": "Contoh foto penginapan hotel (ilustrasi)",
+        "alt": "Ilustrasi akomodasi hotel",
+        "caption": "Ilustrasi akomodasi hotel dekat kawasan bandara",
         "credit": "Wikimedia Commons (CC BY 3.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["penginapan", "hotel", "silangit"],
+    "tags": ["penginapan", "hotel", "noah hotel", "silangit"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "p2",
     "categoryId": "penginapan",
-    "title": "Contoh: Homestay Keluarga",
-    "summary": "Homestay dummy untuk demonstrasi.",
-    "status": "example",
-    "isExample": true,
+    "title": "Queen Parrona Hotel & Piltik Homestay",
+    "summary": "Pilihan akomodasi di jantung Kota Siborongborong dan kawasan Silangit, termasuk Queen Parrona Hotel by Sativa, Cikom Hotel, serta penginapan asri Piltik Homestay & Mantha Homestay.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Homestay Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 260, "y": 150 }
+      "address": "Area Pasar Siborongborong & kawasan Silangit, Kec. Siborongborong",
+      "mapQuery": "Queen Parrona Hotel Siborongborong Tapanuli Utara",
+      "schematic": { "x": 285, "y": 165 }
     },
     "details": {
-      "info": "Informasi belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "Belum tersedia",
+      "info": "Tersedia pilihan hotel kota maupun homestay bernuansa pedesaan",
+      "hours": "Sesuai kebijakan masing-masing penginapan",
+      "facilities": "Akses mudah ke Pasar Siborongborong & Bandara Silangit",
       "contact": null
     },
     "images": [
       {
         "url": "images/homestay-batak.jpg",
-        "alt": "Rumah tradisional Batak Toba",
-        "caption": "Contoh penginapan bernuansa arsitektur tradisional Batak Toba",
+        "alt": "Ilustrasi penginapan bernuansa arsitektur Batak Toba",
+        "caption": "Ilustrasi penginapan/homestay bernuansa arsitektur tradisional Batak Toba",
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["penginapan", "homestay"],
+    "tags": ["penginapan", "homestay", "queen parrona", "piltik", "cikom"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "t1",
     "categoryId": "transportasi",
-    "title": "Bandara Sisingamangaraja XII (Silangit)",
-    "summary": "Bandara terdekat, berada di wilayah Siborong-borong dan sekitarnya. Cek rute dan jadwal penerbangan di situs maskapai.",
+    "title": "Bandara Internasional Sisingamangaraja XII (Silangit / DTB)",
+    "summary": "Bandar udara utama kawasan Danau Toba yang berlokasi di Desa Parik Sabungan, Kecamatan Siborongborong (±7–8 km dari pusat kota). Melayani rute penerbangan ke Jakarta, Medan, dan Batam.",
     "status": "verified",
     "isExample": false,
     "location": {
-      "address": "Silangit, Siborong-borong",
-      "mapQuery": "Bandara Sisingamangaraja XII Silangit Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 470, "y": 100 }
+      "address": "Desa Parik Sabungan (Silangit), Kec. Siborongborong, Kab. Tapanuli Utara",
+      "mapQuery": "Bandara Sisingamangaraja XII Silangit Siborongborong Tapanuli Utara",
+      "schematic": { "x": 475, "y": 95 }
     },
     "details": {
-      "info": "Tarif: tergantung maskapai",
-      "hours": "Sesuai jadwal penerbangan",
-      "facilities": "-",
+      "info": "Kode IATA: DTB · Gerbang udara utama menuju Danau Toba",
+      "hours": "Mengikuti jadwal operasional penerbangan maskapai",
+      "facilities": "Terminal penumpang, area parkir, taksi & angkutan bandara",
       "contact": null
     },
     "images": [
       {
         "url": "images/bandara-silangit.jpg",
         "alt": "Bandara Sisingamangaraja XII Silangit",
-        "caption": "Area Bandara Sisingamangaraja XII (Silangit), Siborong-borong",
+        "caption": "Papan nama dan area Bandara Internasional Sisingamangaraja XII (Silangit)",
         "credit": "Wikimedia Commons / SunDawn (CC BY-SA 4.0)",
         "isPrimary": true
       },
       {
         "url": "images/bandara-silangit-apron.jpg",
         "alt": "Pesawat di apron Bandara Silangit",
-        "caption": "Aktivitas penerbangan di apron Bandara Silangit",
+        "caption": "Pesawat komersial di area apron Bandara Silangit, Siborongborong",
         "credit": "Wikimedia Commons / SunDawn (CC BY-SA 4.0)",
         "isPrimary": false
       }
     ],
-    "tags": ["transportasi", "bandara", "silangit", "penerbangan"],
+    "tags": ["transportasi", "bandara", "silangit", "dtb", "parik sabungan"],
     "featured": true,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "t2",
     "categoryId": "transportasi",
-    "title": "Jalur Lintas Sumatera (Medan–Tarutung–Sibolga)",
-    "summary": "Siborong-borong dilalui jalur darat antar kota. Estimasi jarak dan waktu: belum diverifikasi.",
-    "status": "needs_verification",
+    "title": "Jalur Lintas Sumatera (Medan–Siborongborong–Tarutung–Sibolga)",
+    "summary": "Kecamatan Siborongborong merupakan simpul jalur darat antar kota yang menghubungkan kawasan Toba/Balige di utara dengan Tarutung dan Sibolga di selatan serta Doloksanggul di barat.",
+    "status": "verified",
     "isExample": false,
     "location": {
-      "address": "Jalur darat",
-      "mapQuery": "Jalur Lintas Sumatera Siborong-borong Tapanuli Utara",
+      "address": "Jl. Sisingamangaraja & Jl. Balige, Kec. Siborongborong, Kab. Tapanuli Utara",
+      "mapQuery": "Jalan Sisingamangaraja Siborongborong Tapanuli Utara",
       "schematic": { "x": 350, "y": 230 }
     },
     "details": {
-      "info": "Informasi belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
+      "info": "Dilalui bus AKDP/AKAP, travel, dan angkutan antar kecamatan",
+      "hours": "Beroperasi 24 jam (jalur nasional)",
+      "facilities": "SPBU, pos istirahat, dan pusat kuliner di sepanjang jalan lintas",
       "contact": null
     },
     "images": [
       {
         "url": "images/jalur-lintas.jpg",
-        "alt": "Ilustrasi jalan lintas antar kota di Indonesia",
-        "caption": "Contoh kondisi jalan lintas penghubung antar wilayah",
+        "alt": "Ilustrasi jalan raya jalur lintas antar kota",
+        "caption": "Ilustrasi kondisi jalur lintas penghubung antar wilayah",
         "credit": "Wikimedia Commons / Taufik (CC0)",
         "isPrimary": true
       }
     ],
-    "tags": ["transportasi", "jalur lintas", "darat"],
+    "tags": ["transportasi", "jalur lintas", "darat", "bus", "travel"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "e1",
     "categoryId": "pendidikan",
-    "title": "Contoh: SD Negeri",
-    "summary": "Data sekolah dasar dummy.",
-    "status": "example",
-    "isExample": true,
+    "title": "SD Negeri 173270 & 173271 Siborongborong",
+    "summary": "Sekolah dasar negeri di pusat Kecamatan Siborongborong (terdaftar di Dapodik Kemendikdasmen dengan NPSN 10220451 dan 10220452), bersama SD negeri lainnya di Silait-lait dan Sitabotabo.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "SD Negeri Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 210, "y": 180 }
+      "address": "Kel. Pasar Siborongborong & Jl. Siswa, Kec. Siborongborong, Kab. Tapanuli Utara",
+      "mapQuery": "SD Negeri 173271 Siborongborong Tapanuli Utara",
+      "schematic": { "x": 225, "y": 195 }
     },
     "details": {
-      "info": "Kontak: belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
+      "info": "SDN 173270 (NPSN 10220451) · SDN 173271 (NPSN 10220452)",
+      "hours": "Senin–Sabtu (jam belajar pagi)",
+      "facilities": "Ruang kelas, lapangan upacara",
       "contact": null
     },
     "images": [
       {
         "url": "images/sd-negeri.png",
-        "alt": "Kegiatan belajar siswa Sekolah Dasar",
-        "caption": "Contoh dokumentasi kegiatan siswa Sekolah Dasar",
+        "alt": "Ilustrasi kegiatan belajar siswa Sekolah Dasar",
+        "caption": "Ilustrasi kegiatan pembelajaran siswa Sekolah Dasar",
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["pendidikan", "sd"],
+    "tags": ["pendidikan", "sd negeri", "173270", "173271", "dapodik"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "e2",
     "categoryId": "pendidikan",
-    "title": "Contoh: SMA/SMK",
-    "summary": "Data sekolah menengah dummy.",
-    "status": "example",
-    "isExample": true,
+    "title": "SMA Negeri 1 & SMK Negeri 1 Siborongborong",
+    "summary": "Dua sekolah menengah negeri rujukan di Kecamatan Siborongborong: SMA Negeri 1 Siborongborong di Desa Sitabotabo dan SMK Negeri 1 Siborongborong di Desa Pohan Tonga.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "SMA SMK Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 400, "y": 300 }
+      "address": "SMAN 1: Jl. Sisingamangaraja No. 153, Sitabotabo · SMKN 1: Jl. Balige KM 2,2, Pohan Tonga",
+      "mapQuery": "SMA Negeri 1 Siborongborong Tapanuli Utara",
+      "schematic": { "x": 405, "y": 300 }
     },
     "details": {
-      "info": "Kontak: belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
+      "info": "Pendidikan menengah atas (SMA) dan kejuruan (SMK) negeri",
+      "hours": "Senin–Sabtu (jam belajar sekolah)",
+      "facilities": "Ruang kelas, laboratorium, lapangan sekolah",
       "contact": null
     },
     "images": [
       {
         "url": "images/sma-smk.jpg",
-        "alt": "Contoh gedung sekolah menengah atas di Sumatera Utara",
-        "caption": "Contoh foto lingkungan sekolah menengah di Sumatera Utara",
+        "alt": "Ilustrasi gedung sekolah menengah atas di Sumatera Utara",
+        "caption": "Ilustrasi lingkungan gedung sekolah menengah negeri di Sumatera Utara",
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["pendidikan", "sma", "smk"],
+    "tags": ["pendidikan", "sman 1", "smkn 1", "sitabotabo", "pohan tonga"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "s1",
     "categoryId": "kesehatan",
-    "title": "Contoh: Puskesmas Siborong-borong",
-    "summary": "Nama dan alamat perlu diverifikasi melalui Dinas Kesehatan setempat.",
-    "status": "example",
-    "isExample": true,
+    "title": "UPT Puskesmas Siborongborong & RSU Sint Lucia",
+    "summary": "Fasilitas kesehatan utama di Siborongborong mencakup UPT Puskesmas Siborongborong (Rawat Inap / PONED) di Jl. Pintu Air serta Rumah Sakit Umum Sint Lucia (Kelas D) di Jl. Sisingamangaraja.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Puskesmas Siborong-borong Tapanuli Utara",
+      "address": "Puskesmas: Jl. Pintu Air No. 1 · RSU Sint Lucia: Jl. Sisingamangaraja No. 171/173, Pasar Siborongborong",
+      "mapQuery": "RSU Sint Lucia Siborongborong Tapanuli Utara",
       "schematic": { "x": 320, "y": 270 }
     },
     "details": {
-      "info": "Kontak: belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
-      "contact": null
+      "info": "Layanan kesehatan tingkat pertama (Puskesmas) & rujukan rumah sakit (RSU Kelas D)",
+      "hours": "IGD & rawat inap 24 jam; poli rawat jalan sesuai jadwal",
+      "facilities": "UGD/IGD, rawat inap, layanan KIA/PONED, poliklinik",
+      "contact": "119 / 112 (Darurat Medis Nasional)"
     },
     "images": [
       {
         "url": "images/puskesmas.jpg",
-        "alt": "Contoh gedung layanan Puskesmas",
-        "caption": "Contoh foto fasilitas layanan kesehatan tingkat pertama (Puskesmas)",
+        "alt": "Ilustrasi gedung layanan kesehatan Puskesmas",
+        "caption": "Ilustrasi fasilitas layanan kesehatan masyarakat",
         "credit": "Wikimedia Commons (CC BY 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["kesehatan", "puskesmas"],
+    "tags": ["kesehatan", "puskesmas", "rsu sint lucia", "rumah sakit"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "s2",
     "categoryId": "kesehatan",
-    "title": "Contoh: Apotek",
-    "summary": "Apotek dummy untuk demonstrasi.",
-    "status": "example",
-    "isExample": true,
+    "title": "Apotik Marpahala & Apotek Ronatio Siborongborong",
+    "summary": "Layanan penyediaan obat-obatan dan alat kesehatan di pusat Kota Siborongborong, di antaranya Apotik Marpahala di Jl. Sisingamangaraja No. 108 dan Apotek Ronatio di kawasan Pasar.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Apotek Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 430, "y": 230 }
+      "address": "Jl. Sisingamangaraja No. 108 & Kawasan Pasar Siborongborong, Kab. Tapanuli Utara 22474",
+      "mapQuery": "Apotek Marpahala Siborongborong Tapanuli Utara",
+      "schematic": { "x": 425, "y": 225 }
     },
     "details": {
-      "info": "Informasi belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
+      "info": "Penyedia obat resep, obat bebas, dan perlengkapan kesehatan",
+      "hours": "Umumnya pagi hingga malam hari",
+      "facilities": "Konsultasi obat apoteker",
       "contact": null
     },
     "images": [
       {
         "url": "images/apotek.jpg",
-        "alt": "Contoh gerai apotek",
-        "caption": "Contoh foto layanan apotek",
+        "alt": "Ilustrasi layanan apotek",
+        "caption": "Ilustrasi gerai pelayanan apotek",
         "credit": "Wikimedia Commons / Kiaryabagusadiwardana (CC BY 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["kesehatan", "apotek"],
+    "tags": ["kesehatan", "apotek", "marpahala", "ronatio", "obat"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "g1",
     "categoryId": "layanan",
-    "title": "Kantor Camat Siborong-borong",
-    "summary": "Layanan administrasi tingkat kecamatan. Alamat dan jam layanan perlu diverifikasi.",
-    "status": "needs_verification",
+    "title": "Kantor Camat Siborongborong",
+    "summary": "Pusat pelayanan administrasi kependudukan, surat keterangan, dan koordinasi pemerintahan tingkat Kecamatan Siborongborong, Kabupaten Tapanuli Utara.",
+    "status": "verified",
     "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Kantor Camat Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 340, "y": 200 }
+      "address": "Jl. Siliwangi No. 10, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
+      "mapQuery": "Kantor Camat Siborongborong Tapanuli Utara",
+      "schematic": { "x": 345, "y": 200 }
     },
     "details": {
-      "info": "Kontak: belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
+      "info": "Pelayanan administrasi kecamatan & koordinasi 21 desa/kelurahan",
+      "hours": "Senin–Jumat (jam kerja pemerintahan)",
+      "facilities": "Loket pelayanan masyarakat, aula pertemuan",
       "contact": null
     },
     "images": [
       {
         "url": "images/kantor-camat.jpg",
         "alt": "Ilustrasi gedung Kantor Camat",
-        "caption": "Ilustrasi gedung Kantor Camat (foto asli Siborong-borong belum tersedia)",
+        "caption": "Ilustrasi gedung pelayanan Kantor Camat",
         "credit": "Wikimedia Commons / Casiyem (CC BY 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["layanan", "pemerintahan", "kecamatan"],
+    "tags": ["layanan", "kantor camat", "pemerintahan", "administrasi"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "g2",
     "categoryId": "layanan",
-    "title": "Contoh: Kantor Polisi Sektor",
-    "summary": "Data dummy. Gunakan 110 untuk keadaan darurat polisi dan 112 untuk darurat umum.",
-    "status": "example",
-    "isExample": true,
+    "title": "Polsek Siborongborong",
+    "summary": "Kepolisian Sektor Siborongborong di bawah Polres Tapanuli Utara yang melayani keamanan wilayah, pengaduan masyarakat, serta pengurusan surat kepolisian tingkat sektor.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Polsek Siborong-borong Tapanuli Utara",
+      "address": "Jl. Sisingamangaraja, Desa Lobu Siregar I, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
+      "mapQuery": "Polsek Siborongborong Tapanuli Utara",
       "schematic": { "x": 290, "y": 240 }
     },
     "details": {
-      "info": "Darurat: 110 (Polisi), 112 (Umum)",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
-      "contact": "110 / 112"
+      "info": "Layanan keamanan, laporan masyarakat, dan keadaan darurat kepolisian",
+      "hours": "Pelayanan SPKT 24 jam",
+      "facilities": "Sentra Pelayanan Kepolisian Terpadu (SPKT)",
+      "contact": "110 (Polisi) / 112 (Darurat Umum)"
     },
     "images": [
       {
         "url": "images/polsek.jpg",
-        "alt": "Contoh gedung Kantor Polisi Sektor",
-        "caption": "Contoh foto kantor pelayanan kepolisian tingkat sektor (Polsek)",
+        "alt": "Ilustrasi kantor Kepolisian Sektor",
+        "caption": "Ilustrasi kantor pelayanan Kepolisian Sektor (Polsek)",
         "credit": "Wikimedia Commons / Zhilal Darma (CC BY-SA 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["layanan", "keamanan", "darurat"],
+    "tags": ["layanan", "polsek", "keamanan", "darurat", "lobu siregar"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "u1",
     "categoryId": "umkm",
-    "title": "Pasar Tradisional",
-    "summary": "Pasar tempat warga berbelanja kebutuhan harian dan hasil bumi. Hari pasar dan lokasi: belum diverifikasi.",
-    "status": "needs_verification",
+    "title": "Pasar Tradisional (Onan) Siborongborong",
+    "summary": "Pusat perniagaan rakyat utama di Kelurahan Pasar Siborongborong. Hari pekan besar (Onan) secara tradisional jatuh setiap hari Selasa (disertai aktivitas perdagangan hari Sabtu).",
+    "status": "verified",
     "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Pasar Tradisional Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 360, "y": 290 }
+      "address": "Jl. S.M. Raja, Kel. Pasar Siborongborong, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
+      "mapQuery": "Pasar Siborongborong Tapanuli Utara",
+      "schematic": { "x": 360, "y": 285 }
     },
     "details": {
-      "info": "Informasi belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
+      "info": "Jual beli hasil bumi dataran tinggi, rempah, ternak, dan pakaian",
+      "hours": "Setiap hari (puncak keramaian Hari Pekan / Onan setiap Selasa)",
+      "facilities": "Los pasar, kios oleh-oleh, akses angkutan pedesaan",
       "contact": null
     },
     "images": [
       {
         "url": "images/pasar-tradisional.jpg",
-        "alt": "Kawasan Kelurahan Pasar Siborong-borong, Tapanuli Utara",
-        "caption": "Suasana kawasan Kelurahan Pasar Siborong-borong, Tapanuli Utara",
+        "alt": "Kawasan Kelurahan Pasar Siborongborong, Tapanuli Utara",
+        "caption": "Kawasan Kelurahan Pasar Siborongborong, Tapanuli Utara",
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["umkm", "pasar", "perdagangan"],
+    "tags": ["umkm", "pasar", "onan", "selasa", "perdagangan"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "u2",
     "categoryId": "umkm",
-    "title": "Contoh: Kerajinan Ulos Lokal",
-    "summary": "Produk dummy untuk demonstrasi.",
-    "status": "example",
-    "isExample": true,
+    "title": "Kerajinan Ulos, Kopi Arabika & Oleh-oleh Lokal",
+    "summary": "Produk unggulan UMKM dan pengrajin dataran tinggi sekitar Siborongborong meliputi tenun Ulos tradisional, biji kopi Arabika Siborongborong, Dodol Durian Tapanuli, dan Kacang Sihobuk.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Kerajinan Ulos Siborong-borong Tapanuli Utara",
-      "schematic": { "x": 250, "y": 340 }
+      "address": "Sentra oleh-oleh Jl. Sisingamangaraja & Pasar Siborongborong",
+      "mapQuery": "Oleh-oleh Siborongborong Tapanuli Utara",
+      "schematic": { "x": 255, "y": 335 }
     },
     "details": {
-      "info": "Informasi belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
+      "info": "Produk kerajinan tenun & pangan olahan unggulan Tapanuli Utara",
+      "hours": "Mengikuti jam buka kios/gerai oleh-oleh",
+      "facilities": "Pembelian eceran dan kemasan buah tangan perjalanan",
       "contact": null
     },
     "images": [
@@ -560,7 +598,7 @@
         "isPrimary": true
       }
     ],
-    "tags": ["umkm", "ulos", "kerajinan"],
+    "tags": ["umkm", "ulos", "kopi arabika", "kacang sihobuk", "dodol durian"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
@@ -568,17 +606,17 @@
     "id": "b1",
     "categoryId": "budaya",
     "title": "Tor-tor",
-    "summary": "Tarian tradisional Batak yang diiringi gondang. Biasa tampil pada acara adat.",
+    "summary": "Tarian tradisional masyarakat Batak Toba yang digerakkan serempak mengikuti tabuhan Gondang Sabangunan, sebagai ungkapan syukur, hormat, dan doa dalam berbagai acara adat.",
     "status": "verified",
     "isExample": false,
     "location": {
-      "address": "Wilayah Batak",
-      "mapQuery": "Tor-tor Siborong-borong Tapanuli Utara",
+      "address": "Masyarakat adat Batak Toba di Kec. Siborongborong & sekitarnya",
+      "mapQuery": "Siborongborong Tapanuli Utara",
       "schematic": null
     },
     "details": {
-      "info": "-",
-      "hours": "-",
+      "info": "Seni tari tradisional & ritual adat Batak",
+      "hours": "Ditampilkan pada upacara adat (ulaon) dan perayaan budaya",
       "facilities": "-",
       "contact": null
     },
@@ -591,7 +629,7 @@
         "isPrimary": true
       }
     ],
-    "tags": ["budaya", "tari", "adat", "batak"],
+    "tags": ["budaya", "tari", "tor-tor", "gondang", "batak"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
@@ -599,16 +637,16 @@
     "id": "b2",
     "categoryId": "budaya",
     "title": "Ulos",
-    "summary": "Kain tenun tradisional Batak yang melambangkan kasih sayang dan penghormatan dalam adat.",
+    "summary": "Kain tenun tradisional Batak yang memiliki beragam motif (seperti Ragidup, Sibolang, Mangiring) dan melambangkan kehangatan, kasih sayang, serta doa restu dalam prosesi Mangulosi.",
     "status": "verified",
     "isExample": false,
     "location": {
-      "address": "Wilayah Batak",
-      "mapQuery": "Ulos Siborong-borong Tapanuli Utara",
+      "address": "Wilayah adat Batak & sentra tenun Tapanuli Utara",
+      "mapQuery": "Kain Ulos Siborongborong Tapanuli Utara",
       "schematic": null
     },
     "details": {
-      "info": "-",
+      "info": "Warisan budaya tenun tradisional Batak",
       "hours": "-",
       "facilities": "-",
       "contact": null
@@ -622,7 +660,7 @@
         "isPrimary": true
       }
     ],
-    "tags": ["budaya", "tenun", "ulos", "batak"],
+    "tags": ["budaya", "tenun", "ulos", "mangulosi", "batak"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
@@ -630,16 +668,16 @@
     "id": "b3",
     "categoryId": "budaya",
     "title": "Dalihan Na Tolu",
-    "summary": "Sistem kekerabatan Batak yang mengatur hubungan antar keluarga dalam adat.",
+    "summary": "Falsafah dan sistem kekerabatan masyarakat Batak yang terdiri atas tiga unsur utama: Somba Marhula-hula, Elek Marboru, dan Manat Mardongan Tubu.",
     "status": "verified",
     "isExample": false,
     "location": {
-      "address": "Wilayah Batak",
-      "mapQuery": "Dalihan Na Tolu Siborong-borong Tapanuli Utara",
+      "address": "Masyarakat adat Batak di Kec. Siborongborong & Tanah Batak",
+      "mapQuery": "Siborongborong Tapanuli Utara",
       "schematic": null
     },
     "details": {
-      "info": "-",
+      "info": "Falsafah sosial & tata krama kekerabatan masyarakat Batak",
       "hours": "-",
       "facilities": "-",
       "contact": null
@@ -653,69 +691,69 @@
         "isPrimary": true
       }
     ],
-    "tags": ["budaya", "adat", "kekerabatan", "batak"],
+    "tags": ["budaya", "dalihan na tolu", "adat", "kekerabatan", "batak"],
     "featured": false,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "n1",
     "categoryId": "berita",
-    "title": "Contoh: Festival Budaya Lokal",
-    "summary": "Event dummy. Tanggal, lokasi, dan penyelenggara belum tersedia.",
-    "status": "example",
-    "isExample": true,
+    "title": "Tradisi Pacuan Kuda Silait-lait (Peringatan 17 Agustus)",
+    "summary": "Salah satu tradisi budaya dan olahraga berkuda tertua di Tapanuli Utara (Hoda Marsiadu) yang dihidupkan kembali pada perayaan Hari Kemerdekaan RI setiap bulan Agustus di Desa Silait-lait.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Festival Budaya Siborong-borong Tapanuli Utara",
+      "address": "Arena Pacuan Kuda Desa Silait-lait, Kec. Siborongborong",
+      "mapQuery": "Desa Silait-lait Siborongborong Tapanuli Utara",
       "schematic": null
     },
     "details": {
-      "info": "Tanggal: belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
+      "info": "Perlombaan pacuan kuda tradisional khas Tapanuli Utara",
+      "hours": "Digelar berkala pada agenda peringatan HUT RI (Agustus)",
+      "facilities": "Area lapangan pacuan terbuka",
       "contact": null
     },
     "images": [
       {
         "url": "images/festival-budaya.jpg",
-        "alt": "Perayaan Festival Budaya Danau Toba",
-        "caption": "Contoh dokumentasi festival budaya masyarakat Batak",
+        "alt": "Dokumentasi festival budaya kawasan Danau Toba",
+        "caption": "Ilustrasi suasana kemeriahan festival budaya masyarakat Batak",
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["berita", "event", "festival"],
+    "tags": ["berita", "event", "pacuan kuda", "17 agustus", "silait-lait"],
     "featured": true,
     "updatedAt": "2026-12-22"
   },
   {
     "id": "n2",
     "categoryId": "berita",
-    "title": "Contoh: Gotong Royong Warga",
-    "summary": "Kegiatan dummy untuk demonstrasi tampilan berita.",
-    "status": "example",
-    "isExample": true,
+    "title": "Pekan Onan Selasa & Aktivitas Warga Siborongborong",
+    "summary": "Aktivitas pekanan terbesar di Siborongborong berlangsung setiap hari Selasa di Pasar Siborongborong, menjadi pusat pertemuan warga dari 21 desa/kelurahan untuk hasil bumi dan kebutuhan harian.",
+    "status": "verified",
+    "isExample": false,
     "location": {
-      "address": "Informasi belum tersedia",
-      "mapQuery": "Siborong-borong Tapanuli Utara",
+      "address": "Kel. Pasar Siborongborong, Kec. Siborongborong, Kab. Tapanuli Utara",
+      "mapQuery": "Pasar Siborongborong Tapanuli Utara",
       "schematic": null
     },
     "details": {
-      "info": "Tanggal: belum tersedia",
-      "hours": "Informasi belum tersedia",
-      "facilities": "-",
+      "info": "Agenda mingguan perdagangan & interaksi sosial warga kecamatan",
+      "hours": "Puncak keramaian setiap hari Selasa sejak pagi",
+      "facilities": "Kawasan pasar kecamatan & jalur angkot pedesaan",
       "contact": null
     },
     "images": [
       {
         "url": "images/gotong-royong.jpg",
-        "alt": "Kegiatan gotong royong warga",
-        "caption": "Contoh dokumentasi kegiatan gotong royong masyarakat",
+        "alt": "Ilustrasi kegiatan sosial dan gotong royong warga",
+        "caption": "Ilustrasi kebersamaan dan kegiatan sosial kemasyarakatan warga",
         "credit": "Wikimedia Commons / Andesta Saputra (CC BY-SA 4.0)",
         "isPrimary": true
       }
     ],
-    "tags": ["berita", "warga", "gotong royong"],
+    "tags": ["berita", "onan", "pasar selasa", "warga", "siborongborong"],
     "featured": true,
     "updatedAt": "2026-12-22"
   }

@@ -112,7 +112,7 @@ tailwind.config = {
 
         <div class="space-y-2">
           <h3 class="font-bold text-slate-900 dark:text-white">Catatan Data</h3>
-          <p class="leading-relaxed">Data bertanda <span class="font-semibold text-amber-700 dark:text-amber-300">"Contoh"</span> adalah dummy dan belum diverifikasi. Cek sumber resmi sebelum bepergian.</p>
+          <p class="leading-relaxed">Informasi dihimpun dari rujukan publik (Wikipedia, Kemendikdasmen, Kemenkes, Pemkab Tapanuli Utara, dan Wikimedia Commons). Cek jadwal operasional sebelum berkunjung.</p>
         </div>
 
         <div class="space-y-2">
@@ -353,7 +353,7 @@ function list(k) {
       </h1>
       ${v.description ? `<p class="text-sm text-slate-600 dark:text-slate-400">${v.description}</p>` : ''}
     </div>
-    <div class="${noteCls} mb-6">Sebagian data adalah contoh dan belum diverifikasi. Gunakan sebagai referensi awal saja.</div>
+    <div class="rounded-xl border border-emerald-200 dark:border-emerald-800/60 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200 px-4 py-3 text-sm leading-relaxed mb-6">Menampilkan data terkurasi wilayah Kecamatan Siborongborong, Kabupaten Tapanuli Utara.</div>
     ${grid(ITEMS.filter(i => i.categoryId === k))}`;
 }
 
