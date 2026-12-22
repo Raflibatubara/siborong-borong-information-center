@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ev-onan-selasa",
+    "title": "Hari Pekan Utama (Onan Selasa) Siborongborong",
+    "category": "Mingguan",
+    "recurrence": "Setiap Hari Selasa",
+    "month": "Sepanjang Tahun",
+    "time": "06.00 – 16.00 WIB",
+    "location": "Pasar Siborongborong, Jl. S.M. Raja, Kel. Pasar Siborongborong",
+    "description": "Puncak aktivitas perdagangan mingguan masyarakat dari 21 desa/kelurahan di Siborongborong dan sekitarnya. Ramai dengan hasil bumi dataran tinggi, rempah, ternak, ulos, dan kuliner tradisional.",
+    "relatedItemId": "u1"
+  },
+  {
+    "id": "ev-onan-sabtu",
+    "title": "Aktivitas Pasar Pendukung Hari Sabtu",
+    "category": "Mingguan",
+    "recurrence": "Setiap Hari Sabtu",
+    "month": "Sepanjang Tahun",
+    "time": "06.30 – 15.00 WIB",
+    "location": "Pasar Siborongborong, Kel. Pasar Siborongborong",
+    "description": "Aktivitas pasar pekanan pendukung di akhir pekan untuk kebutuhan rumah tangga, hasil pertanian segar, serta oleh-oleh khas Siborongborong.",
+    "relatedItemId": "u1"
+  },
+  {
+    "id": "ev-ibadah-minggu",
+    "title": "Ibadah Minggu & Kebaktian Jemaat HKBP Sabungan",
+    "category": "Mingguan",
+    "recurrence": "Setiap Hari Minggu",
+    "month": "Sepanjang Tahun",
+    "time": "Pagi – Siang WIB",
+    "location": "Gereja HKBP Sabungan Siborongborong, Kel. Pasar Siborongborong",
+    "description": "Ibadah rutin mingguan di salah satu gereja bersejarah dan landmark rohani utama di Distrik XVI Humbang Habinsaran, Kecamatan Siborongborong.",
+    "relatedItemId": "w1"
+  },
+  {
+    "id": "ev-pacuan-kuda",
+    "title": "Pacuan Kuda Tradisional Silait-lait (Hoda Marsiadu)",
+    "category": "Tahunan",
+    "recurrence": "Setiap Bulan Agustus (Momen HUT RI)",
+    "month": "Agustus",
+    "time": "Siang – Sore WIB",
+    "location": "Arena Pacuan Kuda Desa Silait-lait, Kec. Siborongborong",
+    "description": "Tradisi berkuda tradisional tanpa pelana warisan era sejarah Siborongborong yang rutin dihidupkan kembali pada perayaan Hari Kemerdekaan RI ke-17 Agustus.",
+    "relatedItemId": "w3"
+  },
+  {
+    "id": "ev-hut-taput",
+    "title": "Hari Jadi Kabupaten Tapanuli Utara",
+    "category": "Tahunan",
+    "recurrence": "Setiap Tanggal 5 Oktober",
+    "month": "Oktober",
+    "time": "Rangkaian Acara Daerah",
+    "location": "Kabupaten Tapanuli Utara (Tarutung & Kecamatan Siborongborong)",
+    "description": "Peringatan berdirinya daerah Tapanuli (berdasarkan Besluit No. 1 tanggal 5 Oktober 1945) yang dirayakan dengan pameran pembangunan, pasar rakyat, dan pagelaran seni budaya Batak.",
+    "relatedItemId": "n1"
+  },
+  {
+    "id": "ev-adat-budaya",
+    "title": "Perhelatan Adat Batak (Tor-tor & Mangulosi)",
+    "category": "Budaya & Adat",
+    "recurrence": "Berkala Sepanjang Tahun",
+    "month": "Menyesuaikan Agenda Adat",
+    "time": "Siang WIB",
+    "location": "Balai Pertemuan / Huta di Kecamatan Siborongborong",
+    "description": "Pelaksanaan upacara adat masyarakat Batak Toba di Siborongborong yang menampilkan Gondang Sabangunan, tarian Tor-tor, pemberian kain Ulos, dan sajian Arsik Ikan Mas.",
+    "relatedItemId": "b1"
+  }
+]

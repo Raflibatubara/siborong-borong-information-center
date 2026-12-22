@@ -5,9 +5,9 @@ window.SBB_DB = {
     "id": "wisata",
     "name": "Wisata",
     "icon": "ðŸž",
-    "colorFrom": "#1f7a5a",
-    "colorTo": "#2b7bb9",
-    "description": "Panorama dataran tinggi, ruang terbuka, dan situs sejarah lokal.",
+    "colorFrom": "#0f5c46",
+    "colorTo": "#0e7490",
+    "description": "Wisata religi, landmark ikonik, dan pacuan kuda tradisional di Siborongborong.",
     "showInNav": true,
     "sortOrder": 1
   },
@@ -15,9 +15,9 @@ window.SBB_DB = {
     "id": "kuliner",
     "name": "Kuliner",
     "icon": "ðŸ²",
-    "colorFrom": "#b5651d",
-    "colorTo": "#e0a040",
-    "description": "Hidangan khas Batak dan rumah makan lokal di sekitar Siborong-borong.",
+    "colorFrom": "#b45309",
+    "colorTo": "#d97706",
+    "description": "Ombus-ombus legendaris, Mi Gomak, Kopi Arabika, Arsik, Lappet, dan rumah makan lokal.",
     "showInNav": true,
     "sortOrder": 2
   },
@@ -25,59 +25,59 @@ window.SBB_DB = {
     "id": "penginapan",
     "name": "Penginapan",
     "icon": "ðŸ¨",
-    "colorFrom": "#2b7bb9",
-    "colorTo": "#5aa0d0",
-    "description": "Hotel dan homestay di wilayah kecamatan dan sekitar Bandara Silangit.",
-    "showInNav": true,
+    "colorFrom": "#0369a1",
+    "colorTo": "#0ea5e9",
+    "description": "Hotel dan homestay di pusat kota Siborongborong dan kawasan Bandara Silangit.",
+    "showInNav": false,
     "sortOrder": 3
   },
   {
     "id": "transportasi",
     "name": "Transportasi",
-    "icon": "ðŸšŒ",
-    "colorFrom": "#4a6572",
-    "colorTo": "#7a99a8",
-    "description": "Akses transportasi udara Bandara Silangit dan jalur darat lintas Sumatera.",
-    "showInNav": true,
+    "icon": "âœˆ",
+    "colorFrom": "#334155",
+    "colorTo": "#64748b",
+    "description": "Bandara Internasional Sisingamangaraja XII (Silangit / DTB) dan Jalur Lintas Sumatera.",
+    "showInNav": false,
     "sortOrder": 4
   },
   {
     "id": "pendidikan",
     "name": "Pendidikan",
     "icon": "ðŸŽ“",
-    "colorFrom": "#6a4fb0",
-    "colorTo": "#9a84d6",
-    "description": "Informasi satuan pendidikan dasar dan menengah.",
-    "showInNav": true,
+    "colorFrom": "#4338ca",
+    "colorTo": "#6366f1",
+    "description": "Sekolah dasar dan menengah negeri rujukan di Kecamatan Siborongborong.",
+    "showInNav": false,
     "sortOrder": 5
   },
   {
     "id": "kesehatan",
     "name": "Kesehatan",
     "icon": "ðŸ¥",
-    "colorFrom": "#c0392b",
-    "colorTo": "#e57368",
-    "description": "Fasilitas kesehatan masyarakat dan apotek setempat.",
-    "showInNav": true,
+    "colorFrom": "#be123c",
+    "colorTo": "#e11d48",
+    "description": "UPT Puskesmas Siborongborong, RSU Sint Lucia, dan layanan apotek setempat.",
+    "showInNav": false,
     "sortOrder": 6
   },
   {
     "id": "layanan",
     "name": "Pemerintahan & Layanan",
     "icon": "ðŸ›",
-    "colorFrom": "#37474f",
-    "colorTo": "#78909c",
-    "description": "Layanan administrasi pemerintahan kecamatan dan layanan darurat.",
+    "colorFrom": "#1e293b",
+    "colorTo": "#475569",
+    "description": "Kantor Camat Siborongborong, Polsek Siborongborong, dan layanan darurat.",
     "showInNav": false,
     "sortOrder": 7
   },
   {
     "id": "umkm",
-    "name": "UMKM",
+    "name": "UMKM & Produk Lokal",
     "icon": "ðŸ›",
-    "colorFrom": "#2e8b57",
-    "colorTo": "#7bc99a",
-    "description": "Pasar tradisional, hasil bumi, dan kerajinan lokal.",
+    "colorFrom": "#15803d",
+    "colorTo": "#22c55e",
+    "description": "Pasar Onan Siborongborong, tenun Ulos, kopi Arabika, dan sentra oleh-oleh daerah.",
     "showInNav": true,
     "sortOrder": 8
   },
@@ -85,20 +85,20 @@ window.SBB_DB = {
     "id": "budaya",
     "name": "Budaya",
     "icon": "ðŸŽ¶",
-    "colorFrom": "#8e3b46",
-    "colorTo": "#c46a74",
-    "description": "Warisan budaya, seni tari, tenun ulos, dan sistem kekerabatan Batak.",
-    "showInNav": true,
+    "colorFrom": "#881337",
+    "colorTo": "#be123c",
+    "description": "Warisan budaya Batak Toba: Tari Tor-tor, tenun Ulos, dan falsafah Dalihan Na Tolu.",
+    "showInNav": false,
     "sortOrder": 9
   },
   {
     "id": "berita",
     "name": "Berita & Event",
     "icon": "ðŸ“°",
-    "colorFrom": "#1f6f8b",
-    "colorTo": "#4fa3c0",
-    "description": "Agenda budaya, kegiatan warga, dan informasi acara lokal.",
-    "showInNav": true,
+    "colorFrom": "#0f766e",
+    "colorTo": "#14b8a6",
+    "description": "Agenda budaya, tradisi masyarakat, dan kegiatan daerah di Siborongborong.",
+    "showInNav": false,
     "sortOrder": 10
   }
 ],
@@ -113,6 +113,7 @@ window.SBB_DB = {
     "location": {
       "address": "Kel. Pasar Siborongborong, Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "HKBP Sabungan Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.200, "lng": 98.967, "accuracy": "verified" },
       "schematic": { "x": 335, "y": 235 }
     },
     "details": {
@@ -144,6 +145,7 @@ window.SBB_DB = {
     "location": {
       "address": "Pusat Kota, Kel. Pasar Siborongborong, Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "Tugu Ombus-ombus Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2142, "lng": 98.9742, "accuracy": "area" },
       "schematic": { "x": 365, "y": 255 }
     },
     "details": {
@@ -175,6 +177,7 @@ window.SBB_DB = {
     "location": {
       "address": "Desa Silait-lait, Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "Pacuan Kuda Silait-lait Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2085, "lng": 98.9585, "accuracy": "area" },
       "schematic": { "x": 250, "y": 290 }
     },
     "details": {
@@ -206,6 +209,7 @@ window.SBB_DB = {
     "location": {
       "address": "Sepanjang Jl. Sisingamangaraja (Ombus-Ombus No. 1) & Pasar Siborongborong",
       "mapQuery": "Ombus-ombus No 1 Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2156, "lng": 98.9756, "accuracy": "area" },
       "schematic": { "x": 380, "y": 210 }
     },
     "details": {
@@ -216,7 +220,7 @@ window.SBB_DB = {
     },
     "images": [
       {
-        "url": "images/ombus-ombus.png",
+        "url": "images/ombus-ombus.jpg",
         "alt": "Kue tradisional Ombus-ombus khas Siborongborong",
         "caption": "Kue Ombus-ombus tradisional berbungkus daun pisang khas Siborongborong",
         "credit": "Wikimedia Commons / Astari28 (CC BY-SA 4.0)",
@@ -237,6 +241,7 @@ window.SBB_DB = {
     "location": {
       "address": "Pasar Siborongborong & Piltik Coffee (kawasan Silangit, Siborongborong)",
       "mapQuery": "Piltik Coffee Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2485, "lng": 98.9815, "accuracy": "area" },
       "schematic": { "x": 430, "y": 165 }
     },
     "details": {
@@ -268,6 +273,7 @@ window.SBB_DB = {
     "location": {
       "address": "Rumah makan khas Batak sekitar Pasar Siborongborong & Jl. Lintas",
       "mapQuery": "Rumah Makan Batak Arsik Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2128, "lng": 98.9725, "accuracy": "area" },
       "schematic": { "x": 310, "y": 240 }
     },
     "details": {
@@ -299,6 +305,7 @@ window.SBB_DB = {
     "location": {
       "address": "Jl. Balige KM 1 & Kawasan Pasar Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "Rumah Makan Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2215, "lng": 98.9772, "accuracy": "area" },
       "schematic": { "x": 330, "y": 320 }
     },
     "details": {
@@ -337,6 +344,7 @@ window.SBB_DB = {
     "location": {
       "address": "Jl. Raya Baligeâ€“Tarutung No. 77, Silangit, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
       "mapQuery": "Noah Hotel Silangit Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2565, "lng": 98.9830, "accuracy": "area" },
       "schematic": { "x": 455, "y": 135 }
     },
     "details": {
@@ -368,6 +376,7 @@ window.SBB_DB = {
     "location": {
       "address": "Area Pasar Siborongborong & kawasan Silangit, Kec. Siborongborong",
       "mapQuery": "Queen Parrona Hotel Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2165, "lng": 98.9735, "accuracy": "area" },
       "schematic": { "x": 285, "y": 165 }
     },
     "details": {
@@ -399,6 +408,7 @@ window.SBB_DB = {
     "location": {
       "address": "Desa Parik Sabungan (Silangit), Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "Bandara Sisingamangaraja XII Silangit Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.26070, "lng": 98.97855, "accuracy": "verified" },
       "schematic": { "x": 475, "y": 95 }
     },
     "details": {
@@ -437,6 +447,7 @@ window.SBB_DB = {
     "location": {
       "address": "Jl. Sisingamangaraja & Jl. Balige, Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "Jalan Sisingamangaraja Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2178, "lng": 98.9761, "accuracy": "area" },
       "schematic": { "x": 350, "y": 230 }
     },
     "details": {
@@ -468,6 +479,7 @@ window.SBB_DB = {
     "location": {
       "address": "Kel. Pasar Siborongborong & Jl. Siswa, Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "SD Negeri 173271 Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2135, "lng": 98.9768, "accuracy": "area" },
       "schematic": { "x": 225, "y": 195 }
     },
     "details": {
@@ -478,7 +490,7 @@ window.SBB_DB = {
     },
     "images": [
       {
-        "url": "images/sd-negeri.png",
+        "url": "images/sd-negeri.jpg",
         "alt": "Ilustrasi kegiatan belajar siswa Sekolah Dasar",
         "caption": "Ilustrasi kegiatan pembelajaran siswa Sekolah Dasar",
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
@@ -499,6 +511,7 @@ window.SBB_DB = {
     "location": {
       "address": "SMAN 1: Jl. Sisingamangaraja No. 153, Sitabotabo Â· SMKN 1: Jl. Balige KM 2,2, Pohan Tonga",
       "mapQuery": "SMA Negeri 1 Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.18470, "lng": 98.95403, "accuracy": "verified" },
       "schematic": { "x": 405, "y": 300 }
     },
     "details": {
@@ -530,6 +543,7 @@ window.SBB_DB = {
     "location": {
       "address": "Puskesmas: Jl. Pintu Air No. 1 Â· RSU Sint Lucia: Jl. Sisingamangaraja No. 171/173, Pasar Siborongborong",
       "mapQuery": "RSU Sint Lucia Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2112, "lng": 98.9722, "accuracy": "area" },
       "schematic": { "x": 320, "y": 270 }
     },
     "details": {
@@ -561,6 +575,7 @@ window.SBB_DB = {
     "location": {
       "address": "Jl. Sisingamangaraja No. 108 & Kawasan Pasar Siborongborong, Kab. Tapanuli Utara 22474",
       "mapQuery": "Apotek Marpahala Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2148, "lng": 98.9752, "accuracy": "area" },
       "schematic": { "x": 425, "y": 225 }
     },
     "details": {
@@ -592,6 +607,7 @@ window.SBB_DB = {
     "location": {
       "address": "Jl. Siliwangi No. 10, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
       "mapQuery": "Kantor Camat Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2162, "lng": 98.9740, "accuracy": "area" },
       "schematic": { "x": 345, "y": 200 }
     },
     "details": {
@@ -623,6 +639,7 @@ window.SBB_DB = {
     "location": {
       "address": "Jl. Sisingamangaraja, Desa Lobu Siregar I, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
       "mapQuery": "Polsek Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2075, "lng": 98.9710, "accuracy": "area" },
       "schematic": { "x": 290, "y": 240 }
     },
     "details": {
@@ -654,6 +671,7 @@ window.SBB_DB = {
     "location": {
       "address": "Jl. S.M. Raja, Kel. Pasar Siborongborong, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
       "mapQuery": "Pasar Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.21504, "lng": 98.97482, "accuracy": "verified" },
       "schematic": { "x": 360, "y": 285 }
     },
     "details": {
@@ -685,6 +703,7 @@ window.SBB_DB = {
     "location": {
       "address": "Sentra oleh-oleh Jl. Sisingamangaraja & Pasar Siborongborong",
       "mapQuery": "Oleh-oleh Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2138, "lng": 98.9760, "accuracy": "area" },
       "schematic": { "x": 255, "y": 335 }
     },
     "details": {
@@ -924,5 +943,73 @@ window.SBB_DB = {
       "url": "https://id.wikipedia.org/wiki/Siborong-borong,_Tapanuli_Utara"
     }
   ]
-}
+},
+  events: [
+  {
+    "id": "ev-onan-selasa",
+    "title": "Hari Pekan Utama (Onan Selasa) Siborongborong",
+    "category": "Mingguan",
+    "recurrence": "Setiap Hari Selasa",
+    "month": "Sepanjang Tahun",
+    "time": "06.00 â€“ 16.00 WIB",
+    "location": "Pasar Siborongborong, Jl. S.M. Raja, Kel. Pasar Siborongborong",
+    "description": "Puncak aktivitas perdagangan mingguan masyarakat dari 21 desa/kelurahan di Siborongborong dan sekitarnya. Ramai dengan hasil bumi dataran tinggi, rempah, ternak, ulos, dan kuliner tradisional.",
+    "relatedItemId": "u1"
+  },
+  {
+    "id": "ev-onan-sabtu",
+    "title": "Aktivitas Pasar Pendukung Hari Sabtu",
+    "category": "Mingguan",
+    "recurrence": "Setiap Hari Sabtu",
+    "month": "Sepanjang Tahun",
+    "time": "06.30 â€“ 15.00 WIB",
+    "location": "Pasar Siborongborong, Kel. Pasar Siborongborong",
+    "description": "Aktivitas pasar pekanan pendukung di akhir pekan untuk kebutuhan rumah tangga, hasil pertanian segar, serta oleh-oleh khas Siborongborong.",
+    "relatedItemId": "u1"
+  },
+  {
+    "id": "ev-ibadah-minggu",
+    "title": "Ibadah Minggu & Kebaktian Jemaat HKBP Sabungan",
+    "category": "Mingguan",
+    "recurrence": "Setiap Hari Minggu",
+    "month": "Sepanjang Tahun",
+    "time": "Pagi â€“ Siang WIB",
+    "location": "Gereja HKBP Sabungan Siborongborong, Kel. Pasar Siborongborong",
+    "description": "Ibadah rutin mingguan di salah satu gereja bersejarah dan landmark rohani utama di Distrik XVI Humbang Habinsaran, Kecamatan Siborongborong.",
+    "relatedItemId": "w1"
+  },
+  {
+    "id": "ev-pacuan-kuda",
+    "title": "Pacuan Kuda Tradisional Silait-lait (Hoda Marsiadu)",
+    "category": "Tahunan",
+    "recurrence": "Setiap Bulan Agustus (Momen HUT RI)",
+    "month": "Agustus",
+    "time": "Siang â€“ Sore WIB",
+    "location": "Arena Pacuan Kuda Desa Silait-lait, Kec. Siborongborong",
+    "description": "Tradisi berkuda tradisional tanpa pelana warisan era sejarah Siborongborong yang rutin dihidupkan kembali pada perayaan Hari Kemerdekaan RI ke-17 Agustus.",
+    "relatedItemId": "w3"
+  },
+  {
+    "id": "ev-hut-taput",
+    "title": "Hari Jadi Kabupaten Tapanuli Utara",
+    "category": "Tahunan",
+    "recurrence": "Setiap Tanggal 5 Oktober",
+    "month": "Oktober",
+    "time": "Rangkaian Acara Daerah",
+    "location": "Kabupaten Tapanuli Utara (Tarutung & Kecamatan Siborongborong)",
+    "description": "Peringatan berdirinya daerah Tapanuli (berdasarkan Besluit No. 1 tanggal 5 Oktober 1945) yang dirayakan dengan pameran pembangunan, pasar rakyat, dan pagelaran seni budaya Batak.",
+    "relatedItemId": "n1"
+  },
+  {
+    "id": "ev-adat-budaya",
+    "title": "Perhelatan Adat Batak (Tor-tor & Mangulosi)",
+    "category": "Budaya & Adat",
+    "recurrence": "Berkala Sepanjang Tahun",
+    "month": "Menyesuaikan Agenda Adat",
+    "time": "Siang WIB",
+    "location": "Balai Pertemuan / Huta di Kecamatan Siborongborong",
+    "description": "Pelaksanaan upacara adat masyarakat Batak Toba di Siborongborong yang menampilkan Gondang Sabangunan, tarian Tor-tor, pemberian kain Ulos, dan sajian Arsik Ikan Mas.",
+    "relatedItemId": "b1"
+  }
+]
 };

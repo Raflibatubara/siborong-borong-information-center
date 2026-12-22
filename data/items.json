@@ -9,6 +9,7 @@
     "location": {
       "address": "Kel. Pasar Siborongborong, Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "HKBP Sabungan Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.200, "lng": 98.967, "accuracy": "verified" },
       "schematic": { "x": 335, "y": 235 }
     },
     "details": {
@@ -40,6 +41,7 @@
     "location": {
       "address": "Pusat Kota, Kel. Pasar Siborongborong, Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "Tugu Ombus-ombus Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2142, "lng": 98.9742, "accuracy": "area" },
       "schematic": { "x": 365, "y": 255 }
     },
     "details": {
@@ -71,6 +73,7 @@
     "location": {
       "address": "Desa Silait-lait, Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "Pacuan Kuda Silait-lait Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2085, "lng": 98.9585, "accuracy": "area" },
       "schematic": { "x": 250, "y": 290 }
     },
     "details": {
@@ -102,6 +105,7 @@
     "location": {
       "address": "Sepanjang Jl. Sisingamangaraja (Ombus-Ombus No. 1) & Pasar Siborongborong",
       "mapQuery": "Ombus-ombus No 1 Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2156, "lng": 98.9756, "accuracy": "area" },
       "schematic": { "x": 380, "y": 210 }
     },
     "details": {
@@ -112,7 +116,7 @@
     },
     "images": [
       {
-        "url": "images/ombus-ombus.png",
+        "url": "images/ombus-ombus.jpg",
         "alt": "Kue tradisional Ombus-ombus khas Siborongborong",
         "caption": "Kue Ombus-ombus tradisional berbungkus daun pisang khas Siborongborong",
         "credit": "Wikimedia Commons / Astari28 (CC BY-SA 4.0)",
@@ -133,6 +137,7 @@
     "location": {
       "address": "Pasar Siborongborong & Piltik Coffee (kawasan Silangit, Siborongborong)",
       "mapQuery": "Piltik Coffee Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2485, "lng": 98.9815, "accuracy": "area" },
       "schematic": { "x": 430, "y": 165 }
     },
     "details": {
@@ -164,6 +169,7 @@
     "location": {
       "address": "Rumah makan khas Batak sekitar Pasar Siborongborong & Jl. Lintas",
       "mapQuery": "Rumah Makan Batak Arsik Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2128, "lng": 98.9725, "accuracy": "area" },
       "schematic": { "x": 310, "y": 240 }
     },
     "details": {
@@ -195,6 +201,7 @@
     "location": {
       "address": "Jl. Balige KM 1 & Kawasan Pasar Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "Rumah Makan Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2215, "lng": 98.9772, "accuracy": "area" },
       "schematic": { "x": 330, "y": 320 }
     },
     "details": {
@@ -233,6 +240,7 @@
     "location": {
       "address": "Jl. Raya Balige–Tarutung No. 77, Silangit, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
       "mapQuery": "Noah Hotel Silangit Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2565, "lng": 98.9830, "accuracy": "area" },
       "schematic": { "x": 455, "y": 135 }
     },
     "details": {
@@ -264,6 +272,7 @@
     "location": {
       "address": "Area Pasar Siborongborong & kawasan Silangit, Kec. Siborongborong",
       "mapQuery": "Queen Parrona Hotel Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2165, "lng": 98.9735, "accuracy": "area" },
       "schematic": { "x": 285, "y": 165 }
     },
     "details": {
@@ -295,6 +304,7 @@
     "location": {
       "address": "Desa Parik Sabungan (Silangit), Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "Bandara Sisingamangaraja XII Silangit Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.26070, "lng": 98.97855, "accuracy": "verified" },
       "schematic": { "x": 475, "y": 95 }
     },
     "details": {
@@ -333,6 +343,7 @@
     "location": {
       "address": "Jl. Sisingamangaraja & Jl. Balige, Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "Jalan Sisingamangaraja Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2178, "lng": 98.9761, "accuracy": "area" },
       "schematic": { "x": 350, "y": 230 }
     },
     "details": {
@@ -364,6 +375,7 @@
     "location": {
       "address": "Kel. Pasar Siborongborong & Jl. Siswa, Kec. Siborongborong, Kab. Tapanuli Utara",
       "mapQuery": "SD Negeri 173271 Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2135, "lng": 98.9768, "accuracy": "area" },
       "schematic": { "x": 225, "y": 195 }
     },
     "details": {
@@ -374,7 +386,7 @@
     },
     "images": [
       {
-        "url": "images/sd-negeri.png",
+        "url": "images/sd-negeri.jpg",
         "alt": "Ilustrasi kegiatan belajar siswa Sekolah Dasar",
         "caption": "Ilustrasi kegiatan pembelajaran siswa Sekolah Dasar",
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
@@ -395,6 +407,7 @@
     "location": {
       "address": "SMAN 1: Jl. Sisingamangaraja No. 153, Sitabotabo · SMKN 1: Jl. Balige KM 2,2, Pohan Tonga",
       "mapQuery": "SMA Negeri 1 Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.18470, "lng": 98.95403, "accuracy": "verified" },
       "schematic": { "x": 405, "y": 300 }
     },
     "details": {
@@ -426,6 +439,7 @@
     "location": {
       "address": "Puskesmas: Jl. Pintu Air No. 1 · RSU Sint Lucia: Jl. Sisingamangaraja No. 171/173, Pasar Siborongborong",
       "mapQuery": "RSU Sint Lucia Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2112, "lng": 98.9722, "accuracy": "area" },
       "schematic": { "x": 320, "y": 270 }
     },
     "details": {
@@ -457,6 +471,7 @@
     "location": {
       "address": "Jl. Sisingamangaraja No. 108 & Kawasan Pasar Siborongborong, Kab. Tapanuli Utara 22474",
       "mapQuery": "Apotek Marpahala Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2148, "lng": 98.9752, "accuracy": "area" },
       "schematic": { "x": 425, "y": 225 }
     },
     "details": {
@@ -488,6 +503,7 @@
     "location": {
       "address": "Jl. Siliwangi No. 10, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
       "mapQuery": "Kantor Camat Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2162, "lng": 98.9740, "accuracy": "area" },
       "schematic": { "x": 345, "y": 200 }
     },
     "details": {
@@ -519,6 +535,7 @@
     "location": {
       "address": "Jl. Sisingamangaraja, Desa Lobu Siregar I, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
       "mapQuery": "Polsek Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2075, "lng": 98.9710, "accuracy": "area" },
       "schematic": { "x": 290, "y": 240 }
     },
     "details": {
@@ -550,6 +567,7 @@
     "location": {
       "address": "Jl. S.M. Raja, Kel. Pasar Siborongborong, Kec. Siborongborong, Kab. Tapanuli Utara 22474",
       "mapQuery": "Pasar Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.21504, "lng": 98.97482, "accuracy": "verified" },
       "schematic": { "x": 360, "y": 285 }
     },
     "details": {
@@ -581,6 +599,7 @@
     "location": {
       "address": "Sentra oleh-oleh Jl. Sisingamangaraja & Pasar Siborongborong",
       "mapQuery": "Oleh-oleh Siborongborong Tapanuli Utara",
+      "geo": { "lat": 2.2138, "lng": 98.9760, "accuracy": "area" },
       "schematic": { "x": 255, "y": 335 }
     },
     "details": {

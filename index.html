@@ -4,10 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Siborong-borong Information Center</title>
-<meta name="description" content="Portal informasi digital Siborong-borong, Tapanuli Utara, Sumatera Utara: wisata, kuliner, budaya, layanan, dan peta.">
+<meta name="description" content="Portal informasi resmi dan terkurasi Kecamatan Siborongborong, Kabupaten Tapanuli Utara, Sumatera Utara: wisata, kuliner, UMKM, fasilitas umum, kalender kegiatan, galeri, dan peta interaktif.">
+<meta property="og:title" content="Siborong-borong Information Center">
+<meta property="og:description" content="Portal informasi digital Kecamatan Siborongborong, Kabupaten Tapanuli Utara, Sumatera Utara.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f5c46'/%3E%3Cpath d='M10 48L25 22l9 14 7-10 13 22H10z' fill='%23fff'/%3E%3Ccircle cx='46' cy='18' r='5' fill='%23f59e0b'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = {
@@ -32,7 +37,7 @@ tailwind.config = {
 </script>
 <style>
   html {
-    scroll-padding-top: calc(72px + env(safe-area-inset-top, 0px));
+    scroll-padding-top: calc(76px + env(safe-area-inset-top, 0px));
   }
   body {
     padding-top: env(safe-area-inset-top, 0px);
@@ -45,11 +50,26 @@ tailwind.config = {
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
-  .map a circle {
-    cursor: pointer;
-    transition: r .15s ease, transform .15s ease;
+  /* Aksen motif geometris terinspirasi Gorga Batak */
+  .gorga-strip {
+    height: 6px;
+    background: repeating-linear-gradient(
+      90deg,
+      #9f1239 0 18px,
+      #f8fafc 18px 24px,
+      #111827 24px 42px,
+      #d97706 42px 48px
+    );
   }
-  .map a:hover circle {
+  .leaflet-container {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    z-index: 10;
+  }
+  .map-svg a circle {
+    cursor: pointer;
+    transition: r .15s ease;
+  }
+  .map-svg a:hover circle {
     r: 12;
   }
   @media (prefers-reduced-motion: reduce) {
@@ -61,541 +81,117 @@ tailwind.config = {
   }
 </style>
 </head>
-<body class="min-h-screen flex flex-col bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased selection:bg-emerald-600 selection:text-white">
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased selection:bg-emerald-700 selection:text-white">
   <div id="ld" class="fixed top-0 left-0 h-0.5 w-0 bg-emerald-500 z-50 transition-all duration-300"></div>
 
-  <header class="sticky top-0 z-30 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="flex flex-wrap md:flex-nowrap items-center justify-between gap-3 py-2.5 md:h-16 md:py-0">
-        <a class="inline-flex items-center gap-2.5 font-extrabold text-emerald-700 dark:text-emerald-400 tracking-tight whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-lg" href="#/">
-          <span class="grid place-items-center w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-600 to-sky-600 text-white text-lg shadow-sm" aria-hidden="true">⛰</span>
+  <header class="sticky top-0 z-30 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md">
+    <div class="gorga-strip"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between gap-3 h-16">
+        <a class="inline-flex items-center gap-2.5 font-extrabold text-emerald-800 dark:text-emerald-400 tracking-tight whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-xl" href="#/">
+          <span class="grid place-items-center w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-700 via-teal-700 to-sky-700 text-white text-lg shadow-sm" aria-hidden="true">⛰</span>
           <span class="leading-tight">
             <span class="block text-base sm:text-lg">Siborong-borong</span>
-            <span class="hidden sm:block text-[11px] font-medium text-slate-500 dark:text-slate-400">Information Center</span>
+            <span class="block text-[11px] font-medium text-slate-500 dark:text-slate-400">Information Center</span>
           </span>
         </a>
 
-        <nav id="nav" aria-label="Navigasi utama" class="order-3 md:order-2 w-full md:w-auto md:flex-1 flex items-center gap-1 overflow-x-auto no-scrollbar pt-2 md:pt-0 border-t border-slate-100 dark:border-slate-800 md:border-t-0"></nav>
+        <nav id="nav" aria-label="Navigasi utama" class="hidden lg:flex items-center gap-1 flex-1 justify-center"></nav>
 
-        <div class="order-2 md:order-3 flex items-center gap-2 shrink-0">
-          <a class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" href="#/cari">
+        <div class="flex items-center gap-2 shrink-0">
+          <a id="nav-search-btn" class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold shadow-sm transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" href="#/cari">
             <span aria-hidden="true">🔍</span>
-            <span>Cari<span class="hidden sm:inline"> Informasi</span></span>
+            <span class="hidden sm:inline">Cari</span>
+            <span id="fav-count-pill" class="hidden px-1.5 py-0.5 rounded-full bg-amber-400 text-slate-900 text-[11px] font-extrabold leading-none"></span>
           </a>
-          <button id="th" type="button" aria-label="Ganti mode terang/gelap" title="Ganti tema terang/gelap" class="inline-flex items-center justify-center w-9 h-9 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">
-            <span id="th-icon" aria-hidden="true">🌓</span>
+          <button id="th" type="button" aria-label="Ganti mode terang atau gelap" title="Ganti tema terang/gelap" class="inline-flex items-center justify-center w-9 h-9 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">
+            <span id="th-icon" aria-hidden="true">🌙</span>
+          </button>
+          <button id="mob-btn" type="button" aria-expanded="false" aria-controls="mob-menu" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">
+            <span id="mob-icon" aria-hidden="true">☰</span>
           </button>
         </div>
       </div>
     </div>
+
+    <div id="mob-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-4 space-y-4 max-h-[80vh] overflow-y-auto"></div>
   </header>
 
   <div id="hero"></div>
 
-  <main id="app" class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 focus:outline-none" tabindex="-1"></main>
+  <main id="app" class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8 focus:outline-none" tabindex="-1"></main>
 
   <footer class="mt-auto border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
-        <div class="space-y-2">
+        <div class="space-y-2.5">
           <div class="inline-flex items-center gap-2 font-bold text-slate-900 dark:text-white">
             <span aria-hidden="true">⛰</span>
             <span>Siborong-borong Information Center</span>
           </div>
-          <p class="leading-relaxed">Portal informasi digital Kecamatan Siborong-borong, Kabupaten Tapanuli Utara, Sumatera Utara.</p>
+          <p class="leading-relaxed">Portal informasi digital Kecamatan Siborongborong, Kabupaten Tapanuli Utara, Sumatera Utara (Kode Pos 22474).</p>
+          <div class="inline-flex flex-wrap gap-1.5 pt-1 text-xs">
+            <span class="px-2 py-0.5 rounded-md bg-rose-50 dark:bg-rose-950/50 text-rose-700 dark:text-rose-300 font-semibold">Polisi: 110</span>
+            <span class="px-2 py-0.5 rounded-md bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 font-semibold">Darurat: 112</span>
+            <span class="px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 font-semibold">Medis: 119</span>
+          </div>
         </div>
 
         <div class="space-y-2">
-          <h3 class="font-bold text-slate-900 dark:text-white">Jelajahi</h3>
-          <p id="fl" class="flex flex-wrap gap-x-3 gap-y-1.5 leading-relaxed"></p>
+          <h3 class="font-bold text-slate-900 dark:text-white">Menu Utama</h3>
+          <ul id="fl-main" class="grid grid-cols-2 gap-x-4 gap-y-1.5"></ul>
         </div>
 
         <div class="space-y-2">
-          <h3 class="font-bold text-slate-900 dark:text-white">Catatan Data</h3>
-          <p class="leading-relaxed">Informasi dihimpun dari rujukan publik (Wikipedia, Kemendikdasmen, Kemenkes, Pemkab Tapanuli Utara, dan Wikimedia Commons). Cek jadwal operasional sebelum berkunjung.</p>
+          <h3 class="font-bold text-slate-900 dark:text-white">Sumber &amp; Verifikasi</h3>
+          <p class="leading-relaxed">Informasi terkurasi dari Wikipedia, Kemendikdasmen (Dapodik), Kemenkes, Pemkab Tapanuli Utara, OpenStreetMap, dan Wikimedia Commons. Pastikan memeriksa jadwal layanan sebelum berkunjung.</p>
         </div>
 
         <div class="space-y-2">
-          <h3 class="font-bold text-slate-900 dark:text-white">Sumber Rujukan</h3>
+          <h3 class="font-bold text-slate-900 dark:text-white">Tautan Rujukan</h3>
           <ul class="space-y-1.5">
-            <li><a class="text-emerald-700 dark:text-emerald-400 hover:underline" href="https://www.openstreetmap.org/search?query=Siborong-borong" target="_blank" rel="noopener">OpenStreetMap ↗</a></li>
-            <li><a class="text-emerald-700 dark:text-emerald-400 hover:underline" href="https://www.google.com/maps/search/Siborong-borong" target="_blank" rel="noopener">Google Maps ↗</a></li>
-            <li><a class="text-emerald-700 dark:text-emerald-400 hover:underline" href="https://id.wikipedia.org/wiki/Siborong-borong,_Tapanuli_Utara" target="_blank" rel="noopener">Wikipedia ↗</a></li>
+            <li><a class="text-emerald-700 dark:text-emerald-400 hover:underline" href="https://taputkab.go.id" target="_blank" rel="noopener">Pemkab Tapanuli Utara ↗</a></li>
+            <li><a class="text-emerald-700 dark:text-emerald-400 hover:underline" href="https://www.openstreetmap.org/search?query=Siborong-borong" target="_blank" rel="noopener">OpenStreetMap Siborongborong ↗</a></li>
+            <li><a class="text-emerald-700 dark:text-emerald-400 hover:underline" href="https://id.wikipedia.org/wiki/Siborong-borong,_Tapanuli_Utara" target="_blank" rel="noopener">Wikipedia Siborongborong ↗</a></li>
           </ul>
         </div>
       </div>
 
       <div class="mt-8 pt-6 border-t border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
-        <span>Portal Informasi Kecamatan Siborong-borong</span>
-        <span>Dibuat untuk kemudahan akses informasi publik lokal</span>
+        <span>© 2026 Siborong-borong Information Center · Tapanuli Utara</span>
+        <span>Platform Informasi Daerah · Akses Cepat &amp; Terbuka</span>
       </div>
     </div>
   </footer>
 
-  <button id="top" type="button" aria-label="Kembali ke atas" class="hidden fixed right-4 bottom-4 sm:right-6 sm:bottom-6 z-30 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg shadow-emerald-900/20 font-bold text-lg transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">↑</button>
+  <!-- Lightbox Modal Galeri -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+    <button id="lb-close" type="button" aria-label="Tutup pratinjau" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white text-xl grid place-items-center transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white">✕</button>
+    <button id="lb-prev" type="button" aria-label="Foto sebelumnya" class="hidden sm:grid absolute left-4 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white text-xl place-items-center transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white">‹</button>
+    <div class="max-w-4xl w-full flex flex-col items-center gap-3">
+      <img id="lb-img" src="" alt="" class="max-h-[75vh] w-auto max-w-full rounded-2xl shadow-2xl object-contain bg-slate-900">
+      <div class="text-center text-white space-y-1 max-w-2xl px-2">
+        <p id="lb-title" class="font-bold text-base sm:text-lg"></p>
+        <p id="lb-caption" class="text-xs sm:text-sm text-slate-300"></p>
+        <p id="lb-credit" class="text-[11px] text-slate-400"></p>
+        <div class="pt-1 flex items-center justify-center gap-3">
+          <button id="lb-prev-sm" type="button" class="sm:hidden px-3 py-1 rounded-lg bg-white/15 text-xs">‹ Sebelumnya</button>
+          <a id="lb-link" href="#/" class="inline-flex items-center gap-1 px-3 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition">Lihat Detail →</a>
+          <button id="lb-next-sm" type="button" class="sm:hidden px-3 py-1 rounded-lg bg-white/15 text-xs">Berikutnya ›</button>
+        </div>
+      </div>
+    </div>
+    <button id="lb-next" type="button" aria-label="Foto berikutnya" class="hidden sm:grid absolute right-4 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white text-xl place-items-center transition focus:outline-none focus-visible:ring-2 focus-visible:ring-white">›</button>
+  </div>
 
+  <!-- Toast Container -->
+  <div id="toast-root" class="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:bottom-6 z-50 flex flex-col gap-2 pointer-events-none max-w-sm ml-auto" aria-live="polite"></div>
+
+  <!-- Back to top -->
+  <button id="top" type="button" aria-label="Kembali ke atas" class="hidden fixed right-4 bottom-20 sm:right-6 sm:bottom-20 z-30 w-11 h-11 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white shadow-lg shadow-emerald-900/25 font-bold text-lg transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">↑</button>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="data/db.js"></script>
-<script>
-let CAT_LIST = [];
-let CATS = {};
-let ITEMS = [];
-let ABOUT = { title: "Tentang Siborong-borong", overview: "", facts: [], sources: [] };
-let NAV = [];
-
-async function loadDatabase() {
-  let db = window.SBB_DB || null;
-  if (location.protocol !== "file:") {
-    try {
-      const [cRes, iRes, aRes] = await Promise.all([
-        fetch("data/categories.json"),
-        fetch("data/items.json"),
-        fetch("data/about.json")
-      ]);
-      if (cRes.ok && iRes.ok && aRes.ok) {
-        db = {
-          categories: await cRes.json(),
-          items: await iRes.json(),
-          about: await aRes.json()
-        };
-      }
-    } catch (e) {}
-  }
-  if (!db) throw new Error("Database tidak dapat dimuat.");
-
-  CAT_LIST = [...db.categories].sort((a, b) => (a.sortOrder || 0) - (b.sortOrder || 0));
-  CATS = Object.fromEntries(CAT_LIST.map(c => [c.id, c]));
-  ITEMS = db.items || [];
-  ABOUT = db.about || ABOUT;
-  NAV = [
-    ["", "Home"],
-    ["tentang", "Tentang"],
-    ...CAT_LIST.filter(c => c.showInNav !== false).map(c => [c.id, c.name]),
-    ["peta", "Peta"]
-  ];
-}
-
-const $ = s => document.querySelector(s);
-const app = $("#app");
-let fav = [];
-try { fav = JSON.parse(localStorage.getItem("sb-fav") || "[]"); } catch (e) {}
-const saveFav = () => { try { localStorage.setItem("sb-fav", JSON.stringify(fav)); } catch (e) {} };
-const gm = q => "https://www.google.com/maps/search/" + encodeURIComponent(q);
-const isEx = i => Boolean(i.isExample || i.status === "example");
-const needsVerify = i => i.status === "needs_verification";
-const primaryImg = i => (i.images && (i.images.find(img => img.isPrimary) || i.images[0])) || null;
-
-function statusBadge(i) {
-  if (isEx(i)) {
-    return '<span class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-100 dark:bg-amber-900/60 text-amber-800 dark:text-amber-200">Contoh / belum diverifikasi</span>';
-  }
-  if (needsVerify(i)) {
-    return '<span class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-orange-100 dark:bg-orange-900/50 text-orange-800 dark:text-orange-200">Perlu verifikasi info</span>';
-  }
-  return '<span class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200">Terverifikasi</span>';
-}
-
-const btnSecondary = "inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500";
-const btnPrimary = "inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500";
-const inputCls = "w-full sm:flex-1 min-w-[200px] px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500";
-const noteCls = "rounded-xl border border-amber-200 dark:border-amber-800/60 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200 px-4 py-3 text-sm leading-relaxed";
-
-function card(i) {
-  const k = CATS[i.categoryId];
-  const img = primaryImg(i);
-  const isFav = fav.includes(i.id);
-  const favBtnCls = isFav
-    ? "inline-flex items-center justify-center gap-1 px-3 py-2 rounded-xl border border-amber-300 dark:border-amber-700 bg-amber-50 dark:bg-amber-900/40 text-amber-800 dark:text-amber-200 text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
-    : btnSecondary;
-
-  return `
-  <article class="group flex flex-col rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-200">
-    <div class="relative h-36 grid place-items-center text-4xl select-none overflow-hidden" style="background:linear-gradient(135deg,${k.colorFrom},${k.colorTo})">
-      <span class="drop-shadow-sm transition-transform duration-200 group-hover:scale-110" aria-hidden="true">${k.icon}</span>
-      ${img ? `<img src="${img.url}" alt="${img.alt || i.title}" loading="lazy" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">` : ''}
-      ${img ? '<div class="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-black/10 pointer-events-none"></div>' : ''}
-      <span class="absolute top-3 left-3 z-10 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white/90 text-slate-800 shadow-sm backdrop-blur-sm">${k.name}</span>
-    </div>
-    <div class="p-5 flex-1 flex flex-col gap-2.5">
-      <h3 class="text-base font-bold text-slate-900 dark:text-white leading-snug">
-        <a href="#/detail/${i.id}" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition">${i.title}</a>
-      </h3>
-      ${statusBadge(i)}
-      <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${i.summary}</p>
-      <div class="mt-auto pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2">
-        <a class="${btnSecondary} flex-1" href="#/detail/${i.id}">Detail</a>
-        <button type="button" class="${favBtnCls}" data-fav="${i.id}" aria-pressed="${isFav}">${isFav ? "★ Favorit" : "☆ Simpan"}</button>
-      </div>
-    </div>
-  </article>`;
-}
-
-function grid(a, cols = "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3") {
-  return a.length
-    ? `<div class="grid ${cols} gap-5">${a.map(card).join("")}</div>`
-    : `<div class="${noteCls}">Data tidak ditemukan. Coba kata kunci lain atau pilih kategori berbeda.</div>`;
-}
-
-const bc = (...p) => `
-  <nav class="flex flex-wrap items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400 mb-4" aria-label="Breadcrumb">
-    <a class="hover:text-emerald-600 dark:hover:text-emerald-400 font-medium" href="#/">Home</a>
-    ${p.map(x => `<span aria-hidden="true">/</span><span>${x}</span>`).join("")}
-  </nav>`;
-
-const catBtns = () => CAT_LIST.map(k => {
-  const count = ITEMS.filter(x => x.categoryId === k.id).length;
-  return `
-  <a class="group flex flex-col items-center justify-center text-center p-4 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-emerald-400 dark:hover:border-emerald-600 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition" href="#/${k.id}">
-    <span class="w-12 h-12 mb-2.5 rounded-2xl grid place-items-center text-2xl shadow-sm transition-transform group-hover:scale-110" style="background:linear-gradient(135deg,${k.colorFrom}22,${k.colorTo}33)" aria-hidden="true">${k.icon}</span>
-    <span class="text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 leading-snug">${k.name}</span>
-    <span class="mt-1 text-xs text-slate-500 dark:text-slate-400">${count} data</span>
-  </a>`;
-}).join("");
-
-function sectionHeader(title, subtitle, href) {
-  return `
-  <div class="flex flex-wrap items-end justify-between gap-2 mb-5">
-    <div>
-      <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">${title}</h2>
-      ${subtitle ? `<p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">${subtitle}</p>` : ''}
-    </div>
-    ${href ? `<a href="${href}" class="inline-flex items-center gap-1 text-sm font-semibold text-emerald-700 dark:text-emerald-400 hover:underline">Lihat semua →</a>` : ''}
-  </div>`;
-}
-
-function home() {
-  const pop = ITEMS.filter(i => i.categoryId === "wisata").slice(0, 3);
-  const ku = ITEMS.filter(i => i.categoryId === "kuliner").slice(0, 3);
-  const ev = ITEMS.filter(i => i.categoryId === "berita");
-
-  $("#hero").innerHTML = `
-  <section class="relative overflow-hidden bg-gradient-to-br from-emerald-800 via-teal-700 to-sky-800 text-white">
-    <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image:radial-gradient(circle at 20% 20%, rgba(255,255,255,.35) 0, transparent 45%), radial-gradient(circle at 85% 75%, rgba(255,255,255,.25) 0, transparent 40%)"></div>
-    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20">
-      <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-xs sm:text-sm font-medium mb-4">
-          <span aria-hidden="true">📍</span>
-          <span>${ABOUT.region?.level || "Kecamatan"} ${ABOUT.region?.name || "Siborong-borong"} · ${ABOUT.region?.regency || "Kabupaten Tapanuli Utara"}</span>
-        </div>
-        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">Jelajahi Siborong-borong</h1>
-        <p class="mt-3 text-base sm:text-lg text-emerald-50/90 max-w-2xl leading-relaxed">Temukan informasi wisata dataran tinggi, kuliner khas Batak, transportasi Bandara Silangit, layanan publik, hingga peta wilayah dalam satu portal.</p>
-
-        <form class="mt-7 p-2 rounded-2xl bg-white/95 dark:bg-slate-900/95 shadow-xl flex flex-col sm:flex-row gap-2 max-w-2xl" role="search" id="hs">
-          <div class="relative flex-1 flex items-center">
-            <span class="pl-3.5 text-slate-400" aria-hidden="true">🔍</span>
-            <input id="hq" type="search" placeholder="Cari wisata, kuliner, bandara, layanan…" aria-label="Cari informasi" class="w-full px-3 py-2.5 bg-transparent text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none text-sm sm:text-base">
-          </div>
-          <div class="flex gap-2">
-            <button type="submit" class="flex-1 sm:flex-initial px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition cursor-pointer">Cari</button>
-            <a class="flex-1 sm:flex-initial text-center px-5 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 dark:bg-slate-800 dark:hover:bg-slate-700 text-emerald-800 dark:text-emerald-300 font-semibold text-sm transition" href="#/wisata">Jelajahi</a>
-          </div>
-        </form>
-
-        <div class="mt-5 flex flex-wrap items-center gap-2 text-xs sm:text-sm">
-          <span class="text-emerald-100/80 font-medium">Akses cepat:</span>
-          <a href="#/detail/t1" class="px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 transition">✈ Bandara Silangit</a>
-          <a href="#/kuliner" class="px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 transition">🍲 Kuliner Batak</a>
-          <a href="#/peta" class="px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 transition">🗺 Peta Wilayah</a>
-          <a href="#/tentang" class="px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 transition">ℹ Tentang Daerah</a>
-        </div>
-      </div>
-    </div>
-  </section>`;
-
-  app.innerHTML = `
-  <div class="space-y-12">
-    <section>
-      ${sectionHeader("Kategori Informasi", "Pilih topik untuk melihat daftar informasi Siborong-borong")}
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 sm:gap-4">${catBtns()}</div>
-    </section>
-
-    <section>
-      ${sectionHeader("Destinasi Populer", "Pilihan tempat menarik di sekitar dataran tinggi Siborong-borong", "#/wisata")}
-      ${grid(pop)}
-    </section>
-
-    <section>
-      ${sectionHeader("Kuliner Khas", "Cita rasa khas Batak dan rumah makan lokal", "#/kuliner")}
-      ${grid(ku)}
-    </section>
-
-    <section>
-      ${sectionHeader("Berita & Event", "Kabar kegiatan warga dan agenda budaya setempat", "#/berita")}
-      ${grid(ev, "grid-cols-1 md:grid-cols-2")}
-    </section>
-
-    <section class="rounded-2xl border border-emerald-200/80 dark:border-emerald-900 bg-gradient-to-r from-emerald-50 to-sky-50 dark:from-emerald-950/50 dark:to-sky-950/50 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-      <div class="space-y-1">
-        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">Butuh gambaran lokasi atau daftar favorit?</h2>
-        <p class="text-sm text-slate-600 dark:text-slate-300">Gunakan peta skematis interaktif atau kelola daftar tempat yang sudah Anda simpan.</p>
-      </div>
-      <div class="flex flex-wrap gap-2.5 shrink-0">
-        <a href="#/peta" class="${btnPrimary}">🗺 Buka Peta</a>
-        <a href="#/cari" class="${btnSecondary}">★ Lihat Favorit (${fav.length})</a>
-      </div>
-    </section>
-  </div>`;
-
-  const f = $("#hs");
-  f.onsubmit = e => {
-    e.preventDefault();
-    location.hash = "#/cari?q=" + encodeURIComponent($("#hq").value);
-  };
-}
-
-function list(k) {
-  const v = CATS[k];
-  app.innerHTML = `
-    ${bc(v.name)}
-    <div class="mb-6 space-y-1">
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white flex items-center gap-2.5">
-        <span aria-hidden="true">${v.icon}</span>
-        <span>${v.name}</span>
-      </h1>
-      ${v.description ? `<p class="text-sm text-slate-600 dark:text-slate-400">${v.description}</p>` : ''}
-    </div>
-    <div class="rounded-xl border border-emerald-200 dark:border-emerald-800/60 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200 px-4 py-3 text-sm leading-relaxed mb-6">Menampilkan data terkurasi wilayah Kecamatan Siborongborong, Kabupaten Tapanuli Utara.</div>
-    ${grid(ITEMS.filter(i => i.categoryId === k))}`;
-}
-
-function detail(id) {
-  const i = ITEMS.find(x => x.id === id);
-  if (!i) return nf();
-  const v = CATS[i.categoryId];
-  const img = primaryImg(i);
-  const imgs = i.images || [];
-  const isFav = fav.includes(i.id);
-  const locAddr = i.location?.address || "Informasi belum tersedia";
-  const infoText = i.details?.info || "Informasi belum tersedia";
-  const hoursText = i.details?.hours || "Informasi belum tersedia";
-  const facText = i.details?.facilities || "-";
-  const contactText = i.details?.contact;
-  const mapQuery = i.location?.mapQuery || `${i.title.replace("Contoh: ", "")} Siborong-borong Tapanuli Utara`;
-
-  app.innerHTML = `
-    ${bc(`<a class="hover:text-emerald-600 dark:hover:text-emerald-400 font-medium" href="#/${i.categoryId}">${v.name}</a>`, i.title)}
-    <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm space-y-6">
-      <div class="space-y-3">
-        <div class="flex flex-wrap items-center gap-2">
-          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold text-white" style="background:linear-gradient(135deg,${v.colorFrom},${v.colorTo})">${v.icon} ${v.name}</span>
-          ${statusBadge(i)}
-        </div>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">${i.title}</h1>
-        ${isEx(i) ? `<div class="${noteCls}">Data contoh / belum diverifikasi. Jangan dijadikan rujukan resmi.</div>` : ''}
-        ${needsVerify(i) ? `<div class="${noteCls}">Informasi lokasi atau rincian layanan masih memerlukan verifikasi lapangan/resmi.</div>` : ''}
-        ${img ? `<div class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800 aspect-video max-h-80"><img src="${img.url}" alt="${img.alt || i.title}" onerror="this.parentElement.remove()" class="w-full h-full object-cover"></div>` : ''}
-        <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-base">${i.summary}</p>
-      </div>
-
-      <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 p-4 sm:p-5 border border-slate-100 dark:border-slate-800 text-sm">
-        <div><dt class="font-semibold text-slate-500 dark:text-slate-400">Lokasi</dt><dd class="mt-0.5 font-medium text-slate-900 dark:text-white">${locAddr}</dd></div>
-        <div><dt class="font-semibold text-slate-500 dark:text-slate-400">Info</dt><dd class="mt-0.5 font-medium text-slate-900 dark:text-white">${infoText}</dd></div>
-        <div><dt class="font-semibold text-slate-500 dark:text-slate-400">Jam</dt><dd class="mt-0.5 font-medium text-slate-900 dark:text-white">${hoursText}</dd></div>
-        <div><dt class="font-semibold text-slate-500 dark:text-slate-400">Fasilitas</dt><dd class="mt-0.5 font-medium text-slate-900 dark:text-white">${facText}</dd></div>
-        ${contactText ? `<div><dt class="font-semibold text-slate-500 dark:text-slate-400">Kontak</dt><dd class="mt-0.5 font-medium text-slate-900 dark:text-white">${contactText}</dd></div>` : ''}
-        ${i.updatedAt ? `<div><dt class="font-semibold text-slate-500 dark:text-slate-400">Pembaruan data</dt><dd class="mt-0.5 font-medium text-slate-900 dark:text-white">${i.updatedAt}</dd></div>` : ''}
-      </dl>
-
-      <div>
-        <h2 class="text-sm font-bold text-slate-700 dark:text-slate-300 mb-3">Galeri Foto</h2>
-        ${imgs.length ? `
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            ${imgs.map(g => `
-              <figure class="overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800">
-                <img src="${g.url}" alt="${g.alt || i.title}" class="w-full h-32 object-cover" onerror="this.remove()">
-                ${g.caption || g.credit ? `<figcaption class="px-3 py-2 text-xs text-slate-600 dark:text-slate-300 space-y-0.5">${g.caption ? `<div>${g.caption}</div>` : ''}${g.credit ? `<div class="text-[11px] text-slate-400 dark:text-slate-500">Sumber: ${g.credit}</div>` : ''}</figcaption>` : ''}
-              </figure>`).join("")}
-          </div>
-        ` : `
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" aria-label="Galeri foto (placeholder)">
-            ${[1, 2, 3].map(n => `
-              <div class="h-28 rounded-xl grid place-items-center text-center text-xs font-medium text-white/95 shadow-sm" style="background:linear-gradient(135deg,${v.colorFrom},${v.colorTo})">
-                <span>Foto ${n}<br>belum tersedia</span>
-              </div>`).join("")}
-          </div>
-        `}
-      </div>
-
-      <div class="pt-2 flex flex-wrap gap-2.5">
-        <a class="${btnPrimary}" href="${gm(mapQuery)}" target="_blank" rel="noopener">📍 Lihat di Google Maps ↗</a>
-        <button type="button" class="${btnSecondary}" data-fav="${i.id}" aria-pressed="${isFav}">${isFav ? "★ Favorit" : "☆ Simpan"}</button>
-        <a class="${btnSecondary}" href="#/${i.categoryId}">← Kembali</a>
-      </div>
-    </article>`;
-}
-
-function about() {
-  const facts = ABOUT.facts || [];
-  app.innerHTML = `
-    ${bc("Tentang")}
-    <div class="space-y-6">
-      <div class="space-y-3">
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">${ABOUT.title}</h1>
-        <p class="text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">${ABOUT.overview}</p>
-      </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        ${facts.map(a => `
-          <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm">
-            <h3 class="font-bold text-slate-900 dark:text-white mb-1.5">${a.label}</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${a.value}</p>
-          </article>`).join("")}
-      </div>
-      <p class="text-sm text-slate-600 dark:text-slate-400">
-        Sumber umum: <a class="text-emerald-700 dark:text-emerald-400 hover:underline font-medium" href="https://id.wikipedia.org/wiki/Siborong-borong,_Tapanuli_Utara" target="_blank" rel="noopener">Wikipedia ↗</a>.
-        Pemerintahan &amp; layanan publik: <a class="text-emerald-700 dark:text-emerald-400 hover:underline font-medium" href="#/layanan">lihat daftar</a>.
-      </p>
-    </div>`;
-}
-
-function search(q) {
-  app.innerHTML = `
-    ${bc("Cari")}
-    <div class="space-y-6">
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">Cari Informasi</h1>
-      <div class="flex flex-col sm:flex-row gap-3">
-        <input id="sq" type="search" aria-label="Kata kunci" placeholder="Ketik kata kunci…" class="${inputCls}">
-        <select id="sc" aria-label="Kategori" class="sm:w-64 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-          <option value="">Semua kategori</option>
-          ${CAT_LIST.map(v => `<option value="${v.id}">${v.name}</option>`).join("")}
-        </select>
-      </div>
-      <div id="sr"></div>
-      ${fav.length ? `<div class="pt-4 space-y-4"><h2 class="text-xl font-extrabold text-slate-900 dark:text-white">Favorit Anda</h2>${grid(ITEMS.filter(i => fav.includes(i.id)))}</div>` : ""}
-    </div>`;
-
-  $("#sq").value = q;
-  const run = () => {
-    const a = $("#sq").value.toLowerCase();
-    const b = $("#sc").value;
-    $("#sr").innerHTML = grid(ITEMS.filter(i => {
-      if (b && i.categoryId !== b) return false;
-      const haystack = [i.title, i.summary, CATS[i.categoryId].name, i.location?.address || "", ...(i.tags || [])].join(" ").toLowerCase();
-      return haystack.includes(a);
-    }));
-  };
-  $("#sq").oninput = run;
-  $("#sc").onchange = run;
-  run();
-}
-
-function mapPage() {
-  const pts = ITEMS.filter(i => i.location && i.location.schematic);
-  app.innerHTML = `
-    ${bc("Peta")}
-    <div class="space-y-5">
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">Peta Siborong-borong</h1>
-      <div class="${noteCls}">Peta skematis (posisi marker hanya perkiraan dan belum diverifikasi). Untuk peta akurat, buka OpenStreetMap atau Google Maps.</div>
-      <div class="flex flex-col sm:flex-row gap-3">
-        <input id="mq" type="search" placeholder="Cari lokasi…" aria-label="Cari lokasi" class="${inputCls}">
-        <select id="mc" aria-label="Kategori" class="sm:w-56 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-          <option value="">Semua kategori</option>
-          ${CAT_LIST.filter(k => pts.some(p => p.categoryId === k.id)).map(v => `<option value="${v.id}">${v.name}</option>`).join("")}
-        </select>
-        <a class="${btnPrimary} whitespace-nowrap" href="https://www.openstreetmap.org/search?query=Siborong-borong" target="_blank" rel="noopener">Buka OpenStreetMap ↗</a>
-      </div>
-      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-2 sm:p-3 shadow-sm">
-        <svg class="map w-full rounded-xl" viewBox="0 0 600 420" role="img" aria-label="Peta skematis" id="mp"></svg>
-      </div>
-      <div id="ml"></div>
-    </div>`;
-
-  const run = () => {
-    const a = $("#mq").value.toLowerCase();
-    const b = $("#mc").value;
-    const r = pts.filter(i => (!b || i.categoryId === b) && i.title.toLowerCase().includes(a));
-    $("#mp").innerHTML =
-      `<rect width="600" height="420" fill="#cfe8dc" opacity=".45"/><path d="M0 330 Q150 250 300 230 T600 130" stroke="#64748b" stroke-width="5" fill="none" stroke-dasharray="10 6"/><text x="16" y="28" fill="currentColor" font-size="13" font-weight="600">Utara ↑ · garis putus = jalur lintas (ilustrasi)</text>` +
-      r.map(i => `<a href="#/detail/${i.id}"><title>${i.title}</title><circle cx="${i.location.schematic.x}" cy="${i.location.schematic.y}" r="9" fill="${CATS[i.categoryId].colorFrom}" stroke="#fff" stroke-width="2.5"/></a>`).join("");
-    $("#ml").innerHTML = r.length
-      ? `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">${r.map(i => `<a class="flex items-center gap-3 p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-emerald-400 dark:hover:border-emerald-600 text-sm font-semibold text-slate-800 dark:text-slate-100 shadow-sm transition" href="#/detail/${i.id}"><span class="text-xl">${CATS[i.categoryId].icon}</span><span>${i.title}</span></a>`).join("")}</div>`
-      : `<div class="${noteCls}">Lokasi tidak ditemukan.</div>`;
-  };
-  $("#mq").oninput = run;
-  $("#mc").onchange = run;
-  run();
-}
-
-function nf() {
-  app.innerHTML = `
-  <div class="text-center py-16 space-y-4">
-    <h1 class="text-6xl sm:text-7xl font-extrabold text-emerald-600 dark:text-emerald-400">404</h1>
-    <p class="text-slate-600 dark:text-slate-400 max-w-md mx-auto">Halaman tidak ditemukan. Mungkin alamatnya salah atau sudah dipindahkan.</p>
-    <a class="${btnPrimary}" href="#/">Kembali ke Home</a>
-  </div>`;
-}
-
-function route(keepScroll = false) {
-  const l = $("#ld");
-  l.style.width = "70%";
-  const h = location.hash.slice(2);
-  const [p, q = ""] = h.split("?");
-  const [a, b] = p.split("/");
-  $("#hero").innerHTML = "";
-  try {
-    if (!a) home();
-    else if (a === "tentang") about();
-    else if (a === "detail") detail(b);
-    else if (a === "peta") mapPage();
-    else if (a === "cari") search(decodeURIComponent((q.match(/q=([^&]*)/) || [, ""])[1]));
-    else if (CATS[a]) list(a);
-    else nf();
-  } catch (e) {
-    nf();
-  }
-
-  document.querySelectorAll("nav#nav a").forEach(x => {
-    const active = x.getAttribute("href") === "#/" + (a === "detail" ? "" : (a || ""));
-    x.className = active
-      ? "px-3 py-1.5 rounded-lg text-sm font-semibold whitespace-nowrap bg-emerald-600 text-white shadow-sm transition"
-      : "px-3 py-1.5 rounded-lg text-sm font-medium whitespace-nowrap text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition";
-  });
-
-  document.title = (a ? (CATS[a] ? CATS[a].name : a) + " – " : "") + "Siborong-borong Information Center";
-  if (!keepScroll) scrollTo(0, 0);
-  setTimeout(() => {
-    l.style.width = "100%";
-    setTimeout(() => { l.style.width = "0"; }, 250);
-  }, 80);
-}
-
-const syncThemeIcon = () => {
-  const isDark = document.documentElement.classList.contains("dark");
-  $("#th-icon").textContent = isDark ? "☀️" : "🌙";
-};
-syncThemeIcon();
-
-$("#th").onclick = () => {
-  const r = document.documentElement;
-  const nextDark = !r.classList.contains("dark");
-  r.classList.toggle("dark", nextDark);
-  r.dataset.theme = nextDark ? "dark" : "light";
-  try { localStorage.setItem("sb-theme", nextDark ? "dark" : "light"); } catch (e) {}
-  syncThemeIcon();
-};
-
-const tp = $("#top");
-tp.onclick = () => scrollTo(0, 0);
-addEventListener("scroll", () => {
-  tp.classList.toggle("hidden", scrollY <= 400);
-});
-
-loadDatabase().then(() => {
-  $("#nav").innerHTML = NAV.map(n => `<a href="#/${n[0]}">${n[1]}</a>`).join("");
-  $("#fl").innerHTML = NAV.slice(1, 7).map(n => `<a class="hover:text-emerald-600 dark:hover:text-emerald-400 hover:underline" href="#/${n[0]}">${n[1]}</a>`).join("") + `<a class="hover:text-emerald-600 dark:hover:text-emerald-400 hover:underline" href="#/layanan">Layanan</a>`;
-
-  document.addEventListener("click", e => {
-    const b = e.target.closest("[data-fav]");
-    if (!b) return;
-    const id = b.dataset.fav;
-    fav = fav.includes(id) ? fav.filter(x => x !== id) : [...fav, id];
-    saveFav();
-    route(true);
-  });
-
-  addEventListener("hashchange", () => route(false));
-  route(false);
-}).catch(err => {
-  app.innerHTML = `<div class="${noteCls}">Gagal memuat database portal: ${err.message}</div>`;
-});
-</script>
+<script src="js/app.js"></script>
 </body>
 </html>
